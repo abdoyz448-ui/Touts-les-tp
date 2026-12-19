@@ -1,0 +1,7 @@
+a=int(input("la valeur de a:"))
+b=int(input("la valeur de b:"))
+print(f"la somme de {a} et {b}est : {a+b}")
+print(f"la diffirence de {a} et {b}est: {a-b}")
+print(f"la multiplication entre {a} et {b} est : {a*b}")
+print(f"la division de {a} sur {b} est : {a/b}")
+print(f"le module de {a} sur {b} est : {a%b}")

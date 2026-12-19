@@ -1,0 +1,5 @@
+n1=float(input("taper la valeur de n1:"))
+n2=float(input("taper la valeur de n2:"))
+n3=float(input("taper la valeur de n3:"))
+n4=float(input("taper la valeur de n4:"))
+print(f"le moyenne de cette nomber est: {(n1+n2+n3+n4)/4}")

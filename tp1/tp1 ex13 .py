@@ -1,0 +1,5 @@
+qt=float(input("taper la quantité achetée:"))
+pu=float(input("taper le prix unitaire :"))
+print(f"le prix total avant reduction est: {qt*pu}")
+print(f"le montant de reduction est: {(qt*pu)*0.15}")
+print(f"le prix final a payer est: {(qt*pu)-(qt*pu)*0.15}")
