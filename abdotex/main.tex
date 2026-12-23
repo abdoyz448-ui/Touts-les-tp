@@ -1,24 +1,17 @@
-
 \documentclass[12pt,a4paper]{report}
-
-% ==============================
-% 1. Packages
-% ==============================
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 
 \usepackage{graphicx}
+\usepackage{amssymb}
 \usepackage{xcolor}
 \usepackage{geometry}
 \usepackage{setspace}
 
 \usepackage{graphicx} % permet d'insérer les images avec \includegraphics.
 \usepackage{float} % permet de forcer la position des images avec l'option [H].
-% ==============================
-% 2. Mise en page
-% ==============================
 
 \geometry{
     a4paper,
@@ -28,37 +21,27 @@
 \onehalfspacing
 
 % Couleur institutionnelle
-\definecolor{entaBlue}{RGB}{35,55,90}
-
-% ==============================
-% 3. Début du document
-% ==============================
+\definecolor{entaBlue}{RGB}{20,32,54}
 
 \begin{document}
 
-% Page de garde
 \input{page_de_garde}
-% remerciements
-% Remerciements
 \input{remerciements}
 
-% Résumé
 \input{resume}
 
-% Sommaire
 \tableofcontents
 \newpage
 
-% Introduction
 \input{introduction}
-
-% Travaux pratiques
+\input{tp0}
 \input{tp1}
+\input{tp2}
+\input{tp3}
+\input{tp4}
+\input{tp5}
 
 
-% Conclusion générale
 \input{conclusion}
-
-
 
 \end{document}

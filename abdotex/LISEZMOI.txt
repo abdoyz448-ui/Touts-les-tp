@@ -1,0 +1,66 @@
+RAPPORT DES TPs - Abderrahmane Elyazidi
+=======================================
+Compiler : ouvrir main.tex (Overleaf ou TeXstudio) et lancer pdfLaTeX 2 fois.
+
+Fichiers :
+  main.tex            -> fichier principal (réglages + liste des parties)
+  page_de_garde.tex   -> page de garde (logo photo/Logo_ENTAL.png)
+  remerciements.tex, resume.tex, introduction.tex, conclusion.tex
+  tp1.tex ... tp4.tex -> les énoncés des 45 exercices
+
+Images : placer dans le dossier photo/ (png, jpg ou jpeg) :
+  Exercice 01 - Code.png      et   Exercice 01 - Solution.png
+  ... jusqu'à ...
+  Exercice 45 - Code.png      et   Exercice 45 - Solution.png
+Si une image manque, le rapport affiche un cadre "Image manquante" au lieu de planter.
+L’exercice 42 utilise la capture "Exercice 42 - Code sans solution.png" ;
+aucune capture de solution n’est fournie pour cet exercice.
+
+Correspondance :
+TP1 - Exercice  1  ->  Exercice 01 - Code.png  /  Exercice 01 - Solution.png
+TP1 - Exercice  2  ->  Exercice 02 - Code.png  /  Exercice 02 - Solution.png
+TP1 - Exercice  3  ->  Exercice 03 - Code.png  /  Exercice 03 - Solution.png
+TP1 - Exercice  4  ->  Exercice 04 - Code.png  /  Exercice 04 - Solution.png
+TP1 - Exercice  5  ->  Exercice 05 - Code.png  /  Exercice 05 - Solution.png
+TP1 - Exercice  6  ->  Exercice 06 - Code.png  /  Exercice 06 - Solution.png
+TP1 - Exercice  7  ->  Exercice 07 - Code.png  /  Exercice 07 - Solution.png
+TP1 - Exercice  8  ->  Exercice 08 - Code.png  /  Exercice 08 - Solution.png
+TP1 - Exercice  9  ->  Exercice 09 - Code.png  /  Exercice 09 - Solution.png
+TP1 - Exercice 10  ->  Exercice 10 - Code.png  /  Exercice 10 - Solution.png
+TP1 - Exercice 11  ->  Exercice 11 - Code.png  /  Exercice 11 - Solution.png
+TP1 - Exercice 12  ->  Exercice 12 - Code.png  /  Exercice 12 - Solution.png
+TP1 - Exercice 13  ->  Exercice 13 - Code.png  /  Exercice 13 - Solution.png
+TP1 - Exercice 14  ->  Exercice 14 - Code.png  /  Exercice 14 - Solution.png
+TP2 - Exercice  1  ->  Exercice 15 - Code.png  /  Exercice 15 - Solution.png
+TP2 - Exercice  2  ->  Exercice 16 - Code.png  /  Exercice 16 - Solution.png
+TP2 - Exercice  3  ->  Exercice 17 - Code.png  /  Exercice 17 - Solution.png
+TP2 - Exercice  4  ->  Exercice 18 - Code.png  /  Exercice 18 - Solution.png
+TP2 - Exercice  5  ->  Exercice 19 - Code.png  /  Exercice 19 - Solution.png
+TP2 - Exercice  6  ->  Exercice 20 - Code.png  /  Exercice 20 - Solution.png
+TP2 - Exercice  7  ->  Exercice 21 - Code.png  /  Exercice 21 - Solution.png
+TP2 - Exercice  8  ->  Exercice 22 - Code.png  /  Exercice 22 - Solution.png
+TP2 - Exercice  9  ->  Exercice 23 - Code.png  /  Exercice 23 - Solution.png
+TP2 - Exercice 10  ->  Exercice 24 - Code.png  /  Exercice 24 - Solution.png
+TP2 - Exercice 11  ->  Exercice 25 - Code.png  /  Exercice 25 - Solution.png
+TP2 - Exercice 12  ->  Exercice 26 - Code.png  /  Exercice 26 - Solution.png
+TP3 - Exercice  1  ->  Exercice 27 - Code.png  /  Exercice 27 - Solution.png
+TP3 - Exercice  2  ->  Exercice 28 - Code.png  /  Exercice 28 - Solution.png
+TP3 - Exercice  3  ->  Exercice 29 - Code.png  /  Exercice 29 - Solution.png
+TP3 - Exercice  4  ->  Exercice 30 - Code.png  /  Exercice 30 - Solution.png
+TP3 - Exercice  5  ->  Exercice 31 - Code.png  /  Exercice 31 - Solution.png
+TP3 - Exercice  6  ->  Exercice 32 - Code.png  /  Exercice 32 - Solution.png
+TP3 - Exercice  7  ->  Exercice 33 - Code.png  /  Exercice 33 - Solution.png
+TP3 - Exercice  8  ->  Exercice 34 - Code.png  /  Exercice 34 - Solution.png
+TP3 - Exercice  9  ->  Exercice 35 - Code.png  /  Exercice 35 - Solution.png
+TP3 - Exercice 10  ->  Exercice 36 - Code.png  /  Exercice 36 - Solution.png
+TP3 - Exercice 11  ->  Exercice 37 - Code.png  /  Exercice 37 - Solution.png
+TP3 - Exercice 12  ->  Exercice 38 - Code.png  /  Exercice 38 - Solution.png
+TP3 - Exercice 13  ->  Exercice 39 - Code.png  /  Exercice 39 - Solution.png
+TP3 - Exercice 14  ->  Exercice 40 - Code.png  /  Exercice 40 - Solution.png
+TP4 - Exercice  1  ->  Exercice 41 - Code.png  /  Exercice 41 - Solution.png
+TP4 - Exercice  2  ->  Exercice 42 - Code.png  /  Exercice 42 - Solution.png
+TP4 - Exercice  3  ->  Exercice 43 - Code.png  /  Exercice 43 - Solution.png
+TP4 - Exercice  4  ->  Exercice 44 - Code.png  /  Exercice 44 - Solution.png
+TP4 - Exercice  5  ->  Exercice 45 - Code.png  /  Exercice 45 - Solution.png
+
+ATTENTION : l'exercice 12 du TP 3 manque dans votre fichier d'origine (Exercice 38). Son énoncé est à compléter dans tp3.tex.

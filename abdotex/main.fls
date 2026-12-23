@@ -1,0 +1,820 @@
+PWD c:/Users/THINKPAD/Desktop/latex
+INPUT c:/texlive/2026/texmf.cnf
+INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
+INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
+INPUT c:/Users/THINKPAD/Desktop/latex/main.tex
+OUTPUT main.log
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+INPUT c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/inputenc.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1200.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/txtbabel.def
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/locale/fr/babel-french.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel/locale/fr/babel-fr.ini
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel-french/french.ldf
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel-french/french.ldf
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel-french/french.ldf
+INPUT c:/texlive/2026/texmf-dist/tex/generic/babel-french/french3.ldf
+INPUT c:/texlive/2026/texmf-dist/tex/latex/carlisle/scalefnt.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/carlisle/scalefnt.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/setspace/setspace.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/setspace/setspace.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT ./main.aux
+INPUT ./main.aux
+INPUT main.aux
+OUTPUT main.aux
+INPUT c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT ./page_de_garde.tex
+INPUT ./page_de_garde.tex
+INPUT ./page_de_garde.tex
+INPUT ./page_de_garde.tex
+INPUT page_de_garde.tex
+INPUT ./photo/Logo_ENTAL.png
+INPUT ./photo/Logo_ENTAL.png
+INPUT ./photo/Logo_ENTAL.png
+INPUT ./photo/Logo_ENTAL.png
+OUTPUT main.pdf
+INPUT ./photo/Logo_ENTAL.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1440.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm2488.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx2488.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1728.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm2074.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx2074.tfm
+INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc
+INPUT ./remerciements.tex
+INPUT ./remerciements.tex
+INPUT ./remerciements.tex
+INPUT ./remerciements.tex
+INPUT remerciements.tex
+INPUT ./resume.tex
+INPUT ./resume.tex
+INPUT ./resume.tex
+INPUT ./resume.tex
+INPUT resume.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1728.tfm
+INPUT ./main.toc
+INPUT ./main.toc
+INPUT main.toc
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1200.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr6.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi8.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmex10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam7.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
+OUTPUT main.toc
+INPUT ./introduction.tex
+INPUT ./introduction.tex
+INPUT ./introduction.tex
+INPUT ./introduction.tex
+INPUT introduction.tex
+INPUT ./tp0.tex
+INPUT ./tp0.tex
+INPUT ./tp0.tex
+INPUT ./tp0.tex
+INPUT tp0.tex
+INPUT ./photo/ex1.png
+INPUT ./photo/ex1.png
+INPUT ./photo/ex1.png
+INPUT ./photo/ex1.png
+INPUT ./photo/ex1.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/eccc1200.tfm
+INPUT ./photo/s1.png
+INPUT ./photo/s1.png
+INPUT ./photo/s1.png
+INPUT ./photo/s1.png
+INPUT ./photo/s1.png
+INPUT ./photo/ex2.png
+INPUT ./photo/ex2.png
+INPUT ./photo/ex2.png
+INPUT ./photo/ex2.png
+INPUT ./photo/ex2.png
+INPUT ./photo/s2.png
+INPUT ./photo/s2.png
+INPUT ./photo/s2.png
+INPUT ./photo/s2.png
+INPUT ./photo/s2.png
+INPUT ./photo/ex3.png
+INPUT ./photo/ex3.png
+INPUT ./photo/ex3.png
+INPUT ./photo/ex3.png
+INPUT ./photo/ex3.png
+INPUT ./photo/s3.png
+INPUT ./photo/s3.png
+INPUT ./photo/s3.png
+INPUT ./photo/s3.png
+INPUT ./photo/s3.png
+INPUT ./photo/ex4.png
+INPUT ./photo/ex4.png
+INPUT ./photo/ex4.png
+INPUT ./photo/ex4.png
+INPUT ./photo/ex4.png
+INPUT ./photo/s4.png
+INPUT ./photo/s4.png
+INPUT ./photo/s4.png
+INPUT ./photo/s4.png
+INPUT ./photo/s4.png
+INPUT ./tp1.tex
+INPUT ./tp1.tex
+INPUT ./tp1.tex
+INPUT ./tp1.tex
+INPUT tp1.tex
+INPUT ./photo/Exercice 01 - Code.png
+INPUT ./photo/Exercice 01 - Code.png
+INPUT ./photo/Exercice 01 - Code.png
+INPUT ./photo/Exercice 01 - Code.png
+INPUT ./photo/Exercice 01 - Code.png
+INPUT ./photo/Exercice 01 - Solution.png
+INPUT ./photo/Exercice 01 - Solution.png
+INPUT ./photo/Exercice 01 - Solution.png
+INPUT ./photo/Exercice 01 - Solution.png
+INPUT ./photo/Exercice 01 - Solution.png
+INPUT ./photo/Exercice 02 - Code.png
+INPUT ./photo/Exercice 02 - Code.png
+INPUT ./photo/Exercice 02 - Code.png
+INPUT ./photo/Exercice 02 - Code.png
+INPUT ./photo/Exercice 02 - Code.png
+INPUT ./photo/Exercice 02 - Solution.png
+INPUT ./photo/Exercice 02 - Solution.png
+INPUT ./photo/Exercice 02 - Solution.png
+INPUT ./photo/Exercice 02 - Solution.png
+INPUT ./photo/Exercice 02 - Solution.png
+INPUT ./photo/Exercice 03 - Code.png
+INPUT ./photo/Exercice 03 - Code.png
+INPUT ./photo/Exercice 03 - Code.png
+INPUT ./photo/Exercice 03 - Code.png
+INPUT ./photo/Exercice 03 - Code.png
+INPUT ./photo/Exercice 03 - Solution.png
+INPUT ./photo/Exercice 03 - Solution.png
+INPUT ./photo/Exercice 03 - Solution.png
+INPUT ./photo/Exercice 03 - Solution.png
+INPUT ./photo/Exercice 03 - Solution.png
+INPUT ./photo/Exercice 04 - Code.png
+INPUT ./photo/Exercice 04 - Code.png
+INPUT ./photo/Exercice 04 - Code.png
+INPUT ./photo/Exercice 04 - Code.png
+INPUT ./photo/Exercice 04 - Code.png
+INPUT ./photo/Exercice 04 - Solution.png
+INPUT ./photo/Exercice 04 - Solution.png
+INPUT ./photo/Exercice 04 - Solution.png
+INPUT ./photo/Exercice 04 - Solution.png
+INPUT ./photo/Exercice 04 - Solution.png
+INPUT ./photo/Exercice 05 - Code.png
+INPUT ./photo/Exercice 05 - Code.png
+INPUT ./photo/Exercice 05 - Code.png
+INPUT ./photo/Exercice 05 - Code.png
+INPUT ./photo/Exercice 05 - Code.png
+INPUT ./photo/Exercice 05 - Solution.png
+INPUT ./photo/Exercice 05 - Solution.png
+INPUT ./photo/Exercice 05 - Solution.png
+INPUT ./photo/Exercice 05 - Solution.png
+INPUT ./photo/Exercice 05 - Solution.png
+INPUT ./photo/Exercice 06 - Code.png
+INPUT ./photo/Exercice 06 - Code.png
+INPUT ./photo/Exercice 06 - Code.png
+INPUT ./photo/Exercice 06 - Code.png
+INPUT ./photo/Exercice 06 - Code.png
+INPUT ./photo/Exercice 06 - Solution.png
+INPUT ./photo/Exercice 06 - Solution.png
+INPUT ./photo/Exercice 06 - Solution.png
+INPUT ./photo/Exercice 06 - Solution.png
+INPUT ./photo/Exercice 06 - Solution.png
+INPUT ./photo/Exercice 07 - Code.png
+INPUT ./photo/Exercice 07 - Code.png
+INPUT ./photo/Exercice 07 - Code.png
+INPUT ./photo/Exercice 07 - Code.png
+INPUT ./photo/Exercice 07 - Code.png
+INPUT ./photo/Exercice 07 - Solution.png
+INPUT ./photo/Exercice 07 - Solution.png
+INPUT ./photo/Exercice 07 - Solution.png
+INPUT ./photo/Exercice 07 - Solution.png
+INPUT ./photo/Exercice 07 - Solution.png
+INPUT ./photo/Exercice 08 - Code.png
+INPUT ./photo/Exercice 08 - Code.png
+INPUT ./photo/Exercice 08 - Code.png
+INPUT ./photo/Exercice 08 - Code.png
+INPUT ./photo/Exercice 08 - Code.png
+INPUT ./photo/Exercice 08 - Solution.png
+INPUT ./photo/Exercice 08 - Solution.png
+INPUT ./photo/Exercice 08 - Solution.png
+INPUT ./photo/Exercice 08 - Solution.png
+INPUT ./photo/Exercice 08 - Solution.png
+INPUT ./photo/Exercice 09 - Code.png
+INPUT ./photo/Exercice 09 - Code.png
+INPUT ./photo/Exercice 09 - Code.png
+INPUT ./photo/Exercice 09 - Code.png
+INPUT ./photo/Exercice 09 - Code.png
+INPUT ./photo/Exercice 09 - Solution.png
+INPUT ./photo/Exercice 09 - Solution.png
+INPUT ./photo/Exercice 09 - Solution.png
+INPUT ./photo/Exercice 09 - Solution.png
+INPUT ./photo/Exercice 09 - Solution.png
+INPUT ./photo/Exercice 10 - Code.png
+INPUT ./photo/Exercice 10 - Code.png
+INPUT ./photo/Exercice 10 - Code.png
+INPUT ./photo/Exercice 10 - Code.png
+INPUT ./photo/Exercice 10 - Code.png
+INPUT ./photo/Exercice 10 - Solution.png
+INPUT ./photo/Exercice 10 - Solution.png
+INPUT ./photo/Exercice 10 - Solution.png
+INPUT ./photo/Exercice 10 - Solution.png
+INPUT ./photo/Exercice 10 - Solution.png
+INPUT ./photo/Exercice 11 - Code.png
+INPUT ./photo/Exercice 11 - Code.png
+INPUT ./photo/Exercice 11 - Code.png
+INPUT ./photo/Exercice 11 - Code.png
+INPUT ./photo/Exercice 11 - Code.png
+INPUT ./photo/Exercice 11 - Solution.png
+INPUT ./photo/Exercice 11 - Solution.png
+INPUT ./photo/Exercice 11 - Solution.png
+INPUT ./photo/Exercice 11 - Solution.png
+INPUT ./photo/Exercice 11 - Solution.png
+INPUT ./photo/Exercice 12 - Code.png
+INPUT ./photo/Exercice 12 - Code.png
+INPUT ./photo/Exercice 12 - Code.png
+INPUT ./photo/Exercice 12 - Code.png
+INPUT ./photo/Exercice 12 - Code.png
+INPUT ./photo/Exercice 12 - Solution.png
+INPUT ./photo/Exercice 12 - Solution.png
+INPUT ./photo/Exercice 12 - Solution.png
+INPUT ./photo/Exercice 12 - Solution.png
+INPUT ./photo/Exercice 12 - Solution.png
+INPUT ./photo/Exercice 13 - Code.png
+INPUT ./photo/Exercice 13 - Code.png
+INPUT ./photo/Exercice 13 - Code.png
+INPUT ./photo/Exercice 13 - Code.png
+INPUT ./photo/Exercice 13 - Code.png
+INPUT ./photo/Exercice 13 - Solution.png
+INPUT ./photo/Exercice 13 - Solution.png
+INPUT ./photo/Exercice 13 - Solution.png
+INPUT ./photo/Exercice 13 - Solution.png
+INPUT ./photo/Exercice 13 - Solution.png
+INPUT ./photo/Exercice 14 - Code.png
+INPUT ./photo/Exercice 14 - Code.png
+INPUT ./photo/Exercice 14 - Code.png
+INPUT ./photo/Exercice 14 - Code.png
+INPUT ./photo/Exercice 14 - Code.png
+INPUT ./photo/Exercice 14 - Solution.png
+INPUT ./photo/Exercice 14 - Solution.png
+INPUT ./photo/Exercice 14 - Solution.png
+INPUT ./photo/Exercice 14 - Solution.png
+INPUT ./photo/Exercice 14 - Solution.png
+INPUT ./tp2.tex
+INPUT ./tp2.tex
+INPUT ./tp2.tex
+INPUT ./tp2.tex
+INPUT tp2.tex
+INPUT ./photo/Exercice 15 - Code.png
+INPUT ./photo/Exercice 15 - Code.png
+INPUT ./photo/Exercice 15 - Code.png
+INPUT ./photo/Exercice 15 - Code.png
+INPUT ./photo/Exercice 15 - Code.png
+INPUT ./photo/Exercice 15 - Solution.png
+INPUT ./photo/Exercice 15 - Solution.png
+INPUT ./photo/Exercice 15 - Solution.png
+INPUT ./photo/Exercice 15 - Solution.png
+INPUT ./photo/Exercice 15 - Solution.png
+INPUT ./photo/Exercice 16 - Code.png
+INPUT ./photo/Exercice 16 - Code.png
+INPUT ./photo/Exercice 16 - Code.png
+INPUT ./photo/Exercice 16 - Code.png
+INPUT ./photo/Exercice 16 - Code.png
+INPUT ./photo/Exercice 16 - Solution.png
+INPUT ./photo/Exercice 16 - Solution.png
+INPUT ./photo/Exercice 16 - Solution.png
+INPUT ./photo/Exercice 16 - Solution.png
+INPUT ./photo/Exercice 16 - Solution.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1200.tfm
+INPUT ./photo/Exercice 17 - Code.png
+INPUT ./photo/Exercice 17 - Code.png
+INPUT ./photo/Exercice 17 - Code.png
+INPUT ./photo/Exercice 17 - Code.png
+INPUT ./photo/Exercice 17 - Code.png
+INPUT ./photo/Exercice 17 - Solution.png
+INPUT ./photo/Exercice 17 - Solution.png
+INPUT ./photo/Exercice 17 - Solution.png
+INPUT ./photo/Exercice 17 - Solution.png
+INPUT ./photo/Exercice 17 - Solution.png
+INPUT ./photo/Exercice 18 - Code.png
+INPUT ./photo/Exercice 18 - Code.png
+INPUT ./photo/Exercice 18 - Code.png
+INPUT ./photo/Exercice 18 - Code.png
+INPUT ./photo/Exercice 18 - Code.png
+INPUT ./photo/Exercice 18 - Solution.png
+INPUT ./photo/Exercice 18 - Solution.png
+INPUT ./photo/Exercice 18 - Solution.png
+INPUT ./photo/Exercice 18 - Solution.png
+INPUT ./photo/Exercice 18 - Solution.png
+INPUT ./photo/Exercice 19 - Code.png
+INPUT ./photo/Exercice 19 - Code.png
+INPUT ./photo/Exercice 19 - Code.png
+INPUT ./photo/Exercice 19 - Code.png
+INPUT ./photo/Exercice 19 - Code.png
+INPUT ./photo/Exercice 19 - Solution.png
+INPUT ./photo/Exercice 19 - Solution.png
+INPUT ./photo/Exercice 19 - Solution.png
+INPUT ./photo/Exercice 19 - Solution.png
+INPUT ./photo/Exercice 19 - Solution.png
+INPUT ./photo/Exercice 20 - Code.png
+INPUT ./photo/Exercice 20 - Code.png
+INPUT ./photo/Exercice 20 - Code.png
+INPUT ./photo/Exercice 20 - Code.png
+INPUT ./photo/Exercice 20 - Code.png
+INPUT ./photo/Exercice 20 - Solution.png
+INPUT ./photo/Exercice 20 - Solution.png
+INPUT ./photo/Exercice 20 - Solution.png
+INPUT ./photo/Exercice 20 - Solution.png
+INPUT ./photo/Exercice 20 - Solution.png
+INPUT ./photo/Exercice 21 - Code.png
+INPUT ./photo/Exercice 21 - Code.png
+INPUT ./photo/Exercice 21 - Code.png
+INPUT ./photo/Exercice 21 - Code.png
+INPUT ./photo/Exercice 21 - Code.png
+INPUT ./photo/Exercice 21 - Solution.png
+INPUT ./photo/Exercice 21 - Solution.png
+INPUT ./photo/Exercice 21 - Solution.png
+INPUT ./photo/Exercice 21 - Solution.png
+INPUT ./photo/Exercice 21 - Solution.png
+INPUT ./photo/Exercice 22 - Code.png
+INPUT ./photo/Exercice 22 - Code.png
+INPUT ./photo/Exercice 22 - Code.png
+INPUT ./photo/Exercice 22 - Code.png
+INPUT ./photo/Exercice 22 - Code.png
+INPUT ./photo/Exercice 22 - Solution.png
+INPUT ./photo/Exercice 22 - Solution.png
+INPUT ./photo/Exercice 22 - Solution.png
+INPUT ./photo/Exercice 22 - Solution.png
+INPUT ./photo/Exercice 22 - Solution.png
+INPUT ./photo/Exercice 23 - Code.png
+INPUT ./photo/Exercice 23 - Code.png
+INPUT ./photo/Exercice 23 - Code.png
+INPUT ./photo/Exercice 23 - Code.png
+INPUT ./photo/Exercice 23 - Code.png
+INPUT ./photo/Exercice 23 - Solution.png
+INPUT ./photo/Exercice 23 - Solution.png
+INPUT ./photo/Exercice 23 - Solution.png
+INPUT ./photo/Exercice 23 - Solution.png
+INPUT ./photo/Exercice 23 - Solution.png
+INPUT ./photo/Exercice 24 - Code.png
+INPUT ./photo/Exercice 24 - Code.png
+INPUT ./photo/Exercice 24 - Code.png
+INPUT ./photo/Exercice 24 - Code.png
+INPUT ./photo/Exercice 24 - Code.png
+INPUT ./photo/Exercice 24 - Solution.png
+INPUT ./photo/Exercice 24 - Solution.png
+INPUT ./photo/Exercice 24 - Solution.png
+INPUT ./photo/Exercice 24 - Solution.png
+INPUT ./photo/Exercice 24 - Solution.png
+INPUT ./photo/Exercice 25 - Code.png
+INPUT ./photo/Exercice 25 - Code.png
+INPUT ./photo/Exercice 25 - Code.png
+INPUT ./photo/Exercice 25 - Code.png
+INPUT ./photo/Exercice 25 - Code.png
+INPUT ./photo/Exercice 25 - Solution.png
+INPUT ./photo/Exercice 25 - Solution.png
+INPUT ./photo/Exercice 25 - Solution.png
+INPUT ./photo/Exercice 25 - Solution.png
+INPUT ./photo/Exercice 25 - Solution.png
+INPUT ./photo/Exercice 26 - Code.png
+INPUT ./photo/Exercice 26 - Code.png
+INPUT ./photo/Exercice 26 - Code.png
+INPUT ./photo/Exercice 26 - Code.png
+INPUT ./photo/Exercice 26 - Code.png
+INPUT ./photo/Exercice 26 - Solution.png
+INPUT ./photo/Exercice 26 - Solution.png
+INPUT ./photo/Exercice 26 - Solution.png
+INPUT ./photo/Exercice 26 - Solution.png
+INPUT ./photo/Exercice 26 - Solution.png
+INPUT ./tp3.tex
+INPUT ./tp3.tex
+INPUT ./tp3.tex
+INPUT ./tp3.tex
+INPUT tp3.tex
+INPUT ./photo/Exercice 27 - Code.png
+INPUT ./photo/Exercice 27 - Code.png
+INPUT ./photo/Exercice 27 - Code.png
+INPUT ./photo/Exercice 27 - Code.png
+INPUT ./photo/Exercice 27 - Code.png
+INPUT ./photo/Exercice 27 - Solution.png
+INPUT ./photo/Exercice 27 - Solution.png
+INPUT ./photo/Exercice 27 - Solution.png
+INPUT ./photo/Exercice 27 - Solution.png
+INPUT ./photo/Exercice 27 - Solution.png
+INPUT ./photo/Exercice 28 - Code.png
+INPUT ./photo/Exercice 28 - Code.png
+INPUT ./photo/Exercice 28 - Code.png
+INPUT ./photo/Exercice 28 - Code.png
+INPUT ./photo/Exercice 28 - Code.png
+INPUT ./photo/Exercice 28 - Solution.png
+INPUT ./photo/Exercice 28 - Solution.png
+INPUT ./photo/Exercice 28 - Solution.png
+INPUT ./photo/Exercice 28 - Solution.png
+INPUT ./photo/Exercice 28 - Solution.png
+INPUT ./photo/Exercice 29 - Code.png
+INPUT ./photo/Exercice 29 - Code.png
+INPUT ./photo/Exercice 29 - Code.png
+INPUT ./photo/Exercice 29 - Code.png
+INPUT ./photo/Exercice 29 - Code.png
+INPUT ./photo/Exercice 29 - Solution.png
+INPUT ./photo/Exercice 29 - Solution.png
+INPUT ./photo/Exercice 29 - Solution.png
+INPUT ./photo/Exercice 29 - Solution.png
+INPUT ./photo/Exercice 29 - Solution.png
+INPUT ./photo/Exercice 30 - Code.png
+INPUT ./photo/Exercice 30 - Code.png
+INPUT ./photo/Exercice 30 - Code.png
+INPUT ./photo/Exercice 30 - Code.png
+INPUT ./photo/Exercice 30 - Code.png
+INPUT ./photo/Exercice 30 - Solution.png
+INPUT ./photo/Exercice 30 - Solution.png
+INPUT ./photo/Exercice 30 - Solution.png
+INPUT ./photo/Exercice 30 - Solution.png
+INPUT ./photo/Exercice 30 - Solution.png
+INPUT ./photo/Exercice 31 - Code.png
+INPUT ./photo/Exercice 31 - Code.png
+INPUT ./photo/Exercice 31 - Code.png
+INPUT ./photo/Exercice 31 - Code.png
+INPUT ./photo/Exercice 31 - Code.png
+INPUT ./photo/Exercice 31 - Solution.png
+INPUT ./photo/Exercice 31 - Solution.png
+INPUT ./photo/Exercice 31 - Solution.png
+INPUT ./photo/Exercice 31 - Solution.png
+INPUT ./photo/Exercice 31 - Solution.png
+INPUT ./photo/Exercice 32 - Code.png
+INPUT ./photo/Exercice 32 - Code.png
+INPUT ./photo/Exercice 32 - Code.png
+INPUT ./photo/Exercice 32 - Code.png
+INPUT ./photo/Exercice 32 - Code.png
+INPUT ./photo/Exercice 32 - Solution.png
+INPUT ./photo/Exercice 32 - Solution.png
+INPUT ./photo/Exercice 32 - Solution.png
+INPUT ./photo/Exercice 32 - Solution.png
+INPUT ./photo/Exercice 32 - Solution.png
+INPUT ./photo/Exercice 33 - Code.png
+INPUT ./photo/Exercice 33 - Code.png
+INPUT ./photo/Exercice 33 - Code.png
+INPUT ./photo/Exercice 33 - Code.png
+INPUT ./photo/Exercice 33 - Code.png
+INPUT ./photo/Exercice 33 - Solution.png
+INPUT ./photo/Exercice 33 - Solution.png
+INPUT ./photo/Exercice 33 - Solution.png
+INPUT ./photo/Exercice 33 - Solution.png
+INPUT ./photo/Exercice 33 - Solution.png
+INPUT ./photo/Exercice 34 - Code.png
+INPUT ./photo/Exercice 34 - Code.png
+INPUT ./photo/Exercice 34 - Code.png
+INPUT ./photo/Exercice 34 - Code.png
+INPUT ./photo/Exercice 34 - Code.png
+INPUT ./photo/Exercice 34 - Solution.png
+INPUT ./photo/Exercice 34 - Solution.png
+INPUT ./photo/Exercice 34 - Solution.png
+INPUT ./photo/Exercice 34 - Solution.png
+INPUT ./photo/Exercice 34 - Solution.png
+INPUT ./photo/Exercice 35 - Code.png
+INPUT ./photo/Exercice 35 - Code.png
+INPUT ./photo/Exercice 35 - Code.png
+INPUT ./photo/Exercice 35 - Code.png
+INPUT ./photo/Exercice 35 - Code.png
+INPUT ./photo/Exercice 35 - Solution.png
+INPUT ./photo/Exercice 35 - Solution.png
+INPUT ./photo/Exercice 35 - Solution.png
+INPUT ./photo/Exercice 35 - Solution.png
+INPUT ./photo/Exercice 35 - Solution.png
+INPUT ./photo/Exercice 36 - Code.png
+INPUT ./photo/Exercice 36 - Code.png
+INPUT ./photo/Exercice 36 - Code.png
+INPUT ./photo/Exercice 36 - Code.png
+INPUT ./photo/Exercice 36 - Code.png
+INPUT ./photo/Exercice 36 - Solution.png
+INPUT ./photo/Exercice 36 - Solution.png
+INPUT ./photo/Exercice 36 - Solution.png
+INPUT ./photo/Exercice 36 - Solution.png
+INPUT ./photo/Exercice 36 - Solution.png
+INPUT ./photo/Exercice 37 - Code.png
+INPUT ./photo/Exercice 37 - Code.png
+INPUT ./photo/Exercice 37 - Code.png
+INPUT ./photo/Exercice 37 - Code.png
+INPUT ./photo/Exercice 37 - Code.png
+INPUT ./photo/Exercice 37 - Solution.png
+INPUT ./photo/Exercice 37 - Solution.png
+INPUT ./photo/Exercice 37 - Solution.png
+INPUT ./photo/Exercice 37 - Solution.png
+INPUT ./photo/Exercice 37 - Solution.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecti1200.tfm
+INPUT ./photo/Exercice 38 - Code.png
+INPUT ./photo/Exercice 38 - Code.png
+INPUT ./photo/Exercice 38 - Code.png
+INPUT ./photo/Exercice 38 - Code.png
+INPUT ./photo/Exercice 38 - Code.png
+INPUT ./photo/Exercice 38 - Solution.png
+INPUT ./photo/Exercice 38 - Solution.png
+INPUT ./photo/Exercice 38 - Solution.png
+INPUT ./photo/Exercice 38 - Solution.png
+INPUT ./photo/Exercice 38 - Solution.png
+INPUT ./photo/Exercice 39 - Code.png
+INPUT ./photo/Exercice 39 - Code.png
+INPUT ./photo/Exercice 39 - Code.png
+INPUT ./photo/Exercice 39 - Code.png
+INPUT ./photo/Exercice 39 - Code.png
+INPUT ./photo/Exercice 39 - Solution.png
+INPUT ./photo/Exercice 39 - Solution.png
+INPUT ./photo/Exercice 39 - Solution.png
+INPUT ./photo/Exercice 39 - Solution.png
+INPUT ./photo/Exercice 39 - Solution.png
+INPUT ./photo/Exercice 40 - Code.png
+INPUT ./photo/Exercice 40 - Code.png
+INPUT ./photo/Exercice 40 - Code.png
+INPUT ./photo/Exercice 40 - Code.png
+INPUT ./photo/Exercice 40 - Code.png
+INPUT ./photo/Exercice 40 - Solution.png
+INPUT ./photo/Exercice 40 - Solution.png
+INPUT ./photo/Exercice 40 - Solution.png
+INPUT ./photo/Exercice 40 - Solution.png
+INPUT ./photo/Exercice 40 - Solution.png
+INPUT ./tp4.tex
+INPUT ./tp4.tex
+INPUT ./tp4.tex
+INPUT ./tp4.tex
+INPUT tp4.tex
+INPUT ./photo/Exercice 41 - Code.png
+INPUT ./photo/Exercice 41 - Code.png
+INPUT ./photo/Exercice 41 - Code.png
+INPUT ./photo/Exercice 41 - Code.png
+INPUT ./photo/Exercice 41 - Code.png
+INPUT ./photo/Exercice 41 - Solution.png
+INPUT ./photo/Exercice 41 - Solution.png
+INPUT ./photo/Exercice 41 - Solution.png
+INPUT ./photo/Exercice 41 - Solution.png
+INPUT ./photo/Exercice 41 - Solution.png
+INPUT ./photo/Exercice 43 - Code.png
+INPUT ./photo/Exercice 43 - Code.png
+INPUT ./photo/Exercice 43 - Code.png
+INPUT ./photo/Exercice 43 - Code.png
+INPUT ./photo/Exercice 43 - Code.png
+INPUT ./photo/Exercice 43 - Solution.png
+INPUT ./photo/Exercice 43 - Solution.png
+INPUT ./photo/Exercice 43 - Solution.png
+INPUT ./photo/Exercice 43 - Solution.png
+INPUT ./photo/Exercice 43 - Solution.png
+INPUT ./photo/Exercice 44 - Code.png
+INPUT ./photo/Exercice 44 - Code.png
+INPUT ./photo/Exercice 44 - Code.png
+INPUT ./photo/Exercice 44 - Code.png
+INPUT ./photo/Exercice 44 - Code.png
+INPUT ./photo/Exercice 44 - Solution.png
+INPUT ./photo/Exercice 44 - Solution.png
+INPUT ./photo/Exercice 44 - Solution.png
+INPUT ./photo/Exercice 44 - Solution.png
+INPUT ./photo/Exercice 44 - Solution.png
+INPUT ./photo/Exercice 45 - Code.png
+INPUT ./photo/Exercice 45 - Code.png
+INPUT ./photo/Exercice 45 - Code.png
+INPUT ./photo/Exercice 45 - Code.png
+INPUT ./photo/Exercice 45 - Code.png
+INPUT ./photo/Exercice 45 - Solution.png
+INPUT ./photo/Exercice 45 - Solution.png
+INPUT ./photo/Exercice 45 - Solution.png
+INPUT ./photo/Exercice 45 - Solution.png
+INPUT ./photo/Exercice 45 - Solution.png
+INPUT ./tp5.tex
+INPUT ./tp5.tex
+INPUT ./tp5.tex
+INPUT ./tp5.tex
+INPUT tp5.tex
+INPUT ./photo/Exercice 46 - Code.png
+INPUT ./photo/Exercice 46 - Code.png
+INPUT ./photo/Exercice 46 - Code.png
+INPUT ./photo/Exercice 46 - Code.png
+INPUT ./photo/Exercice 46 - Code.png
+INPUT ./photo/Exercice 46 - Solution.png
+INPUT ./photo/Exercice 46 - Solution.png
+INPUT ./photo/Exercice 46 - Solution.png
+INPUT ./photo/Exercice 46 - Solution.png
+INPUT ./photo/Exercice 46 - Solution.png
+INPUT ./photo/Exercice 47 - Code.png
+INPUT ./photo/Exercice 47 - Code.png
+INPUT ./photo/Exercice 47 - Code.png
+INPUT ./photo/Exercice 47 - Code.png
+INPUT ./photo/Exercice 47 - Code.png
+INPUT ./photo/Exercice 47 - Solution.png
+INPUT ./photo/Exercice 47 - Solution.png
+INPUT ./photo/Exercice 47 - Solution.png
+INPUT ./photo/Exercice 47 - Solution.png
+INPUT ./photo/Exercice 47 - Solution.png
+INPUT ./photo/Exercice 48 - Code.png
+INPUT ./photo/Exercice 48 - Code.png
+INPUT ./photo/Exercice 48 - Code.png
+INPUT ./photo/Exercice 48 - Code.png
+INPUT ./photo/Exercice 48 - Code.png
+INPUT ./photo/Exercice 48 - Solution.png
+INPUT ./photo/Exercice 48 - Solution.png
+INPUT ./photo/Exercice 48 - Solution.png
+INPUT ./photo/Exercice 48 - Solution.png
+INPUT ./photo/Exercice 48 - Solution.png
+INPUT ./photo/Exercice 49 - Code.png
+INPUT ./photo/Exercice 49 - Code.png
+INPUT ./photo/Exercice 49 - Code.png
+INPUT ./photo/Exercice 49 - Code.png
+INPUT ./photo/Exercice 49 - Code.png
+INPUT ./photo/Exercice 49 - Solution.png
+INPUT ./photo/Exercice 49 - Solution.png
+INPUT ./photo/Exercice 49 - Solution.png
+INPUT ./photo/Exercice 49 - Solution.png
+INPUT ./photo/Exercice 49 - Solution.png
+INPUT ./photo/Exercice 50 - Code.png
+INPUT ./photo/Exercice 50 - Code.png
+INPUT ./photo/Exercice 50 - Code.png
+INPUT ./photo/Exercice 50 - Code.png
+INPUT ./photo/Exercice 50 - Code.png
+INPUT ./photo/Exercice 50 - Solution.png
+INPUT ./photo/Exercice 50 - Solution.png
+INPUT ./photo/Exercice 50 - Solution.png
+INPUT ./photo/Exercice 50 - Solution.png
+INPUT ./photo/Exercice 50 - Solution.png
+INPUT ./photo/Exercice 51 - Code.png
+INPUT ./photo/Exercice 51 - Code.png
+INPUT ./photo/Exercice 51 - Code.png
+INPUT ./photo/Exercice 51 - Code.png
+INPUT ./photo/Exercice 51 - Code.png
+INPUT ./photo/Exercice 51 - Solution.png
+INPUT ./photo/Exercice 51 - Solution.png
+INPUT ./photo/Exercice 51 - Solution.png
+INPUT ./photo/Exercice 51 - Solution.png
+INPUT ./photo/Exercice 51 - Solution.png
+INPUT ./photo/Exercice 52 - Code.png
+INPUT ./photo/Exercice 52 - Code.png
+INPUT ./photo/Exercice 52 - Code.png
+INPUT ./photo/Exercice 52 - Code.png
+INPUT ./photo/Exercice 52 - Code.png
+INPUT ./photo/Exercice 52 - Solution.png
+INPUT ./photo/Exercice 52 - Solution.png
+INPUT ./photo/Exercice 52 - Solution.png
+INPUT ./photo/Exercice 52 - Solution.png
+INPUT ./photo/Exercice 52 - Solution.png
+INPUT ./photo/Exercice 53 - Code.png
+INPUT ./photo/Exercice 53 - Code.png
+INPUT ./photo/Exercice 53 - Code.png
+INPUT ./photo/Exercice 53 - Code.png
+INPUT ./photo/Exercice 53 - Code.png
+INPUT ./photo/Exercice 53 - Solution.png
+INPUT ./photo/Exercice 53 - Solution.png
+INPUT ./photo/Exercice 53 - Solution.png
+INPUT ./photo/Exercice 53 - Solution.png
+INPUT ./photo/Exercice 53 - Solution.png
+INPUT ./photo/Exercice 54 - Code.png
+INPUT ./photo/Exercice 54 - Code.png
+INPUT ./photo/Exercice 54 - Code.png
+INPUT ./photo/Exercice 54 - Code.png
+INPUT ./photo/Exercice 54 - Code.png
+INPUT ./photo/Exercice 54 - Solution.png
+INPUT ./photo/Exercice 54 - Solution.png
+INPUT ./photo/Exercice 54 - Solution.png
+INPUT ./photo/Exercice 54 - Solution.png
+INPUT ./photo/Exercice 54 - Solution.png
+INPUT ./photo/Exercice 55 - Code.png
+INPUT ./photo/Exercice 55 - Code.png
+INPUT ./photo/Exercice 55 - Code.png
+INPUT ./photo/Exercice 55 - Code.png
+INPUT ./photo/Exercice 55 - Code.png
+INPUT ./photo/Exercice 55 - Solution.png
+INPUT ./photo/Exercice 55 - Solution.png
+INPUT ./photo/Exercice 55 - Solution.png
+INPUT ./photo/Exercice 55 - Solution.png
+INPUT ./photo/Exercice 55 - Solution.png
+INPUT ./photo/Exercice 56 - Code.png
+INPUT ./photo/Exercice 56 - Code.png
+INPUT ./photo/Exercice 56 - Code.png
+INPUT ./photo/Exercice 56 - Code.png
+INPUT ./photo/Exercice 56 - Code.png
+INPUT ./photo/Exercice 56 - Solution.png
+INPUT ./photo/Exercice 56 - Solution.png
+INPUT ./photo/Exercice 56 - Solution.png
+INPUT ./photo/Exercice 56 - Solution.png
+INPUT ./photo/Exercice 56 - Solution.png
+INPUT ./photo/Exercice 57 - Code.png
+INPUT ./photo/Exercice 57 - Code.png
+INPUT ./photo/Exercice 57 - Code.png
+INPUT ./photo/Exercice 57 - Code.png
+INPUT ./photo/Exercice 57 - Code.png
+INPUT ./photo/Exercice 57 - Solution.png
+INPUT ./photo/Exercice 57 - Solution.png
+INPUT ./photo/Exercice 57 - Solution.png
+INPUT ./photo/Exercice 57 - Solution.png
+INPUT ./photo/Exercice 57 - Solution.png
+INPUT ./photo/Exercice 58 - Code.png
+INPUT ./photo/Exercice 58 - Code.png
+INPUT ./photo/Exercice 58 - Code.png
+INPUT ./photo/Exercice 58 - Code.png
+INPUT ./photo/Exercice 58 - Code.png
+INPUT ./photo/Exercice 58 - Solution.png
+INPUT ./photo/Exercice 58 - Solution.png
+INPUT ./photo/Exercice 58 - Solution.png
+INPUT ./photo/Exercice 58 - Solution.png
+INPUT ./photo/Exercice 58 - Solution.png
+INPUT ./photo/Exercice 59 - Code.png
+INPUT ./photo/Exercice 59 - Code.png
+INPUT ./photo/Exercice 59 - Code.png
+INPUT ./photo/Exercice 59 - Code.png
+INPUT ./photo/Exercice 59 - Code.png
+INPUT ./photo/Exercice 59 - Solution.png
+INPUT ./photo/Exercice 59 - Solution.png
+INPUT ./photo/Exercice 59 - Solution.png
+INPUT ./photo/Exercice 59 - Solution.png
+INPUT ./photo/Exercice 59 - Solution.png
+INPUT ./conclusion.tex
+INPUT ./conclusion.tex
+INPUT ./conclusion.tex
+INPUT ./conclusion.tex
+INPUT conclusion.tex
+INPUT main.aux
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb
