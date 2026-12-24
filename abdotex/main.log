@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  24 DEC 2026 03:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.3)  24 DEC 2026 03:25
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -305,12 +305,12 @@ Chapitre 2.
 <photo/Exercice 01 - Code.png, id=65, 292.09125pt x 50.1875pt>
 File: photo/Exercice 01 - Code.png Graphic file (type png)
 <use photo/Exercice 01 - Code.png>
-Package pdftex.def Info: photo/Exercice 01 - Code.png  used on input line 25.
+Package pdftex.def Info: photo/Exercice 01 - Code.png  used on input line 22.
 (pdftex.def)             Requested size: 318.66948pt x 54.75917pt.
 <photo/Exercice 01 - Solution.png, id=66, 385.94188pt x 75.28125pt>
 File: photo/Exercice 01 - Solution.png Graphic file (type png)
 <use photo/Exercice 01 - Solution.png>
-Package pdftex.def Info: photo/Exercice 01 - Solution.png  used on input line 34.
+Package pdftex.def Info: photo/Exercice 01 - Solution.png  used on input line 31.
 (pdftex.def)             Requested size: 318.66948pt x 62.15947pt.
 [11
 
@@ -318,152 +318,152 @@ Package pdftex.def Info: photo/Exercice 01 - Solution.png  used on input line 34
 <photo/Exercice 02 - Code.png, id=72, 329.73187pt x 81.30376pt>
 File: photo/Exercice 02 - Code.png Graphic file (type png)
 <use photo/Exercice 02 - Code.png>
-Package pdftex.def Info: photo/Exercice 02 - Code.png  used on input line 53.
+Package pdftex.def Info: photo/Exercice 02 - Code.png  used on input line 47.
 (pdftex.def)             Requested size: 318.66948pt x 78.57796pt.
 <photo/Exercice 02 - Solution.png, id=73, 381.425pt x 108.90688pt>
 File: photo/Exercice 02 - Solution.png Graphic file (type png)
 <use photo/Exercice 02 - Solution.png>
-Package pdftex.def Info: photo/Exercice 02 - Solution.png  used on input line 62.
+Package pdftex.def Info: photo/Exercice 02 - Solution.png  used on input line 56.
 (pdftex.def)             Requested size: 318.66948pt x 90.99257pt.
 <photo/Exercice 03 - Code.png, id=74, 374.90062pt x 90.83937pt>
 File: photo/Exercice 03 - Code.png Graphic file (type png)
 <use photo/Exercice 03 - Code.png>
-Package pdftex.def Info: photo/Exercice 03 - Code.png  used on input line 83.
+Package pdftex.def Info: photo/Exercice 03 - Code.png  used on input line 74.
 (pdftex.def)             Requested size: 318.66948pt x 77.21936pt.
 <photo/Exercice 03 - Solution.png, id=75, 397.98688pt x 100.87688pt>
 File: photo/Exercice 03 - Solution.png Graphic file (type png)
 <use photo/Exercice 03 - Solution.png>
-Package pdftex.def Info: photo/Exercice 03 - Solution.png  used on input line 92.
+Package pdftex.def Info: photo/Exercice 03 - Solution.png  used on input line 83.
 (pdftex.def)             Requested size: 318.66948pt x 80.77548pt.
  [12 <./photo/Exercice 02 - Code.png> <./photo/Exercice 02 - Solution.png> <./photo/Exercice 03 - Code.png>]
 <photo/Exercice 04 - Code.png, id=83, 378.41376pt x 65.24374pt>
 File: photo/Exercice 04 - Code.png Graphic file (type png)
 <use photo/Exercice 04 - Code.png>
-Package pdftex.def Info: photo/Exercice 04 - Code.png  used on input line 112.
+Package pdftex.def Info: photo/Exercice 04 - Code.png  used on input line 100.
 (pdftex.def)             Requested size: 318.66948pt x 54.94373pt.
 <photo/Exercice 04 - Solution.png, id=84, 406.51875pt x 108.405pt>
 File: photo/Exercice 04 - Solution.png Graphic file (type png)
 <use photo/Exercice 04 - Solution.png>
-Package pdftex.def Info: photo/Exercice 04 - Solution.png  used on input line 121.
+Package pdftex.def Info: photo/Exercice 04 - Solution.png  used on input line 109.
 (pdftex.def)             Requested size: 318.66948pt x 84.98065pt.
 <photo/Exercice 05 - Code.png, id=85, 302.63063pt x 62.2325pt>
 File: photo/Exercice 05 - Code.png Graphic file (type png)
 <use photo/Exercice 05 - Code.png>
-Package pdftex.def Info: photo/Exercice 05 - Code.png  used on input line 145.
+Package pdftex.def Info: photo/Exercice 05 - Code.png  used on input line 130.
 (pdftex.def)             Requested size: 318.66948pt x 65.53122pt.
  [13 <./photo/Exercice 03 - Solution.png> <./photo/Exercice 04 - Code.png> <./photo/Exercice 04 - Solution.png>]
 <photo/Exercice 05 - Solution.png, id=92, 566.61688pt x 137.01187pt>
 File: photo/Exercice 05 - Solution.png Graphic file (type png)
 <use photo/Exercice 05 - Solution.png>
-Package pdftex.def Info: photo/Exercice 05 - Solution.png  used on input line 154.
+Package pdftex.def Info: photo/Exercice 05 - Solution.png  used on input line 139.
 (pdftex.def)             Requested size: 318.66948pt x 77.05853pt.
 <photo/Exercice 06 - Code.png, id=93, 397.98688pt x 82.80937pt>
 File: photo/Exercice 06 - Code.png Graphic file (type png)
 <use photo/Exercice 06 - Code.png>
-Package pdftex.def Info: photo/Exercice 06 - Code.png  used on input line 182.
+Package pdftex.def Info: photo/Exercice 06 - Code.png  used on input line 164.
 (pdftex.def)             Requested size: 318.66948pt x 66.30823pt.
 <photo/Exercice 06 - Solution.png, id=94, 468.24937pt x 140.525pt>
 File: photo/Exercice 06 - Solution.png Graphic file (type png)
 <use photo/Exercice 06 - Solution.png>
-Package pdftex.def Info: photo/Exercice 06 - Solution.png  used on input line 191.
+Package pdftex.def Info: photo/Exercice 06 - Solution.png  used on input line 173.
 (pdftex.def)             Requested size: 318.66948pt x 95.63934pt.
  [14 <./photo/Exercice 05 - Code.png> <./photo/Exercice 05 - Solution.png> <./photo/Exercice 06 - Code.png>]
 <photo/Exercice 07 - Code.png, id=101, 347.79938pt x 157.08687pt>
 File: photo/Exercice 07 - Code.png Graphic file (type png)
 <use photo/Exercice 07 - Code.png>
-Package pdftex.def Info: photo/Exercice 07 - Code.png  used on input line 225.
+Package pdftex.def Info: photo/Exercice 07 - Code.png  used on input line 204.
 (pdftex.def)             Requested size: 318.66948pt x 143.9368pt.
 <photo/Exercice 07 - Solution.png, id=102, 438.13687pt x 145.04187pt>
 File: photo/Exercice 07 - Solution.png Graphic file (type png)
 <use photo/Exercice 07 - Solution.png>
-Package pdftex.def Info: photo/Exercice 07 - Solution.png  used on input line 234.
+Package pdftex.def Info: photo/Exercice 07 - Solution.png  used on input line 213.
 (pdftex.def)             Requested size: 318.66948pt x 105.49458pt.
  [15 <./photo/Exercice 06 - Solution.png> <./photo/Exercice 07 - Code.png>]
 <photo/Exercice 08 - Code.png, id=108, 478.78876pt x 114.92938pt>
 File: photo/Exercice 08 - Code.png Graphic file (type png)
 <use photo/Exercice 08 - Code.png>
-Package pdftex.def Info: photo/Exercice 08 - Code.png  used on input line 261.
+Package pdftex.def Info: photo/Exercice 08 - Code.png  used on input line 237.
 (pdftex.def)             Requested size: 318.66948pt x 76.49371pt.
 <photo/Exercice 08 - Solution.png, id=109, 501.875pt x 168.63pt>
 File: photo/Exercice 08 - Solution.png Graphic file (type png)
 <use photo/Exercice 08 - Solution.png>
-Package pdftex.def Info: photo/Exercice 08 - Solution.png  used on input line 270.
+Package pdftex.def Info: photo/Exercice 08 - Solution.png  used on input line 246.
 (pdftex.def)             Requested size: 318.66948pt x 107.07884pt.
  [16 <./photo/Exercice 07 - Solution.png> <./photo/Exercice 08 - Code.png> <./photo/Exercice 08 - Solution.png>]
 <photo/Exercice 09 - Code.png, id=116, 450.68375pt x 102.88437pt>
 File: photo/Exercice 09 - Code.png Graphic file (type png)
 <use photo/Exercice 09 - Code.png>
-Package pdftex.def Info: photo/Exercice 09 - Code.png  used on input line 293.
+Package pdftex.def Info: photo/Exercice 09 - Code.png  used on input line 266.
 (pdftex.def)             Requested size: 318.66948pt x 72.7517pt.
 <photo/Exercice 09 - Solution.png, id=117, 483.8075pt x 96.36pt>
 File: photo/Exercice 09 - Solution.png Graphic file (type png)
 <use photo/Exercice 09 - Solution.png>
-Package pdftex.def Info: photo/Exercice 09 - Solution.png  used on input line 302.
+Package pdftex.def Info: photo/Exercice 09 - Solution.png  used on input line 275.
 (pdftex.def)             Requested size: 318.66948pt x 63.47133pt.
 <photo/Exercice 10 - Code.png, id=118, 510.90875pt x 57.71562pt>
 File: photo/Exercice 10 - Code.png Graphic file (type png)
 <use photo/Exercice 10 - Code.png>
-Package pdftex.def Info: photo/Exercice 10 - Code.png  used on input line 324.
+Package pdftex.def Info: photo/Exercice 10 - Code.png  used on input line 294.
 (pdftex.def)             Requested size: 318.66948pt x 35.99907pt.
 <photo/Exercice 10 - Solution.png, id=119, 413.04312pt x 96.36pt>
 File: photo/Exercice 10 - Solution.png Graphic file (type png)
 <use photo/Exercice 10 - Solution.png>
-Package pdftex.def Info: photo/Exercice 10 - Solution.png  used on input line 333.
+Package pdftex.def Info: photo/Exercice 10 - Solution.png  used on input line 303.
 (pdftex.def)             Requested size: 318.66948pt x 74.34444pt.
  [17 <./photo/Exercice 09 - Code.png> <./photo/Exercice 09 - Solution.png> <./photo/Exercice 10 - Code.png> <./photo/Exercice 10 - Solution.png>]
 <photo/Exercice 11 - Code.png, id=128, 402.00188pt x 102.3825pt>
 File: photo/Exercice 11 - Code.png Graphic file (type png)
 <use photo/Exercice 11 - Code.png>
-Package pdftex.def Info: photo/Exercice 11 - Code.png  used on input line 362.
+Package pdftex.def Info: photo/Exercice 11 - Code.png  used on input line 329.
 (pdftex.def)             Requested size: 318.66948pt x 81.15936pt.
 <photo/Exercice 11 - Solution.png, id=129, 459.7175pt x 111.91812pt>
 File: photo/Exercice 11 - Solution.png Graphic file (type png)
 <use photo/Exercice 11 - Solution.png>
-Package pdftex.def Info: photo/Exercice 11 - Solution.png  used on input line 371.
+Package pdftex.def Info: photo/Exercice 11 - Solution.png  used on input line 338.
 (pdftex.def)             Requested size: 318.66948pt x 77.58391pt.
 <photo/Exercice 12 - Code.png, id=130, 405.515pt x 90.83937pt>
 File: photo/Exercice 12 - Code.png Graphic file (type png)
 <use photo/Exercice 12 - Code.png>
-Package pdftex.def Info: photo/Exercice 12 - Code.png  used on input line 392.
+Package pdftex.def Info: photo/Exercice 12 - Code.png  used on input line 356.
 (pdftex.def)             Requested size: 318.66948pt x 71.38667pt.
 <photo/Exercice 12 - Solution.png, id=131, 432.11438pt x 141.52875pt>
 File: photo/Exercice 12 - Solution.png Graphic file (type png)
 <use photo/Exercice 12 - Solution.png>
-Package pdftex.def Info: photo/Exercice 12 - Solution.png  used on input line 401.
+Package pdftex.def Info: photo/Exercice 12 - Solution.png  used on input line 365.
 (pdftex.def)             Requested size: 318.66948pt x 104.37546pt.
  [18 <./photo/Exercice 11 - Code.png> <./photo/Exercice 11 - Solution.png> <./photo/Exercice 12 - Code.png>]
 <photo/Exercice 13 - Code.png, id=139, 383.93437pt x 103.88812pt>
 File: photo/Exercice 13 - Code.png Graphic file (type png)
 <use photo/Exercice 13 - Code.png>
-Package pdftex.def Info: photo/Exercice 13 - Code.png  used on input line 434.
+Package pdftex.def Info: photo/Exercice 13 - Code.png  used on input line 395.
 (pdftex.def)             Requested size: 318.66948pt x 86.23344pt.
 <photo/Exercice 13 - Solution.png, id=140, 438.13687pt x 156.585pt>
 File: photo/Exercice 13 - Solution.png Graphic file (type png)
 <use photo/Exercice 13 - Solution.png>
-Package pdftex.def Info: photo/Exercice 13 - Solution.png  used on input line 443.
+Package pdftex.def Info: photo/Exercice 13 - Solution.png  used on input line 404.
 (pdftex.def)             Requested size: 318.66948pt x 113.89035pt.
  [19 <./photo/Exercice 12 - Solution.png> <./photo/Exercice 13 - Code.png> <./photo/Exercice 13 - Solution.png>]
 <photo/Exercice 14 - Code.png, id=147, 356.83313pt x 78.79437pt>
 File: photo/Exercice 14 - Code.png Graphic file (type png)
 <use photo/Exercice 14 - Code.png>
-Package pdftex.def Info: photo/Exercice 14 - Code.png  used on input line 469.
+Package pdftex.def Info: photo/Exercice 14 - Code.png  used on input line 427.
 (pdftex.def)             Requested size: 318.66948pt x 70.37083pt.
 <photo/Exercice 14 - Solution.png, id=148, 450.68375pt x 125.46875pt>
 File: photo/Exercice 14 - Solution.png Graphic file (type png)
 <use photo/Exercice 14 - Solution.png>
-Package pdftex.def Info: photo/Exercice 14 - Solution.png  used on input line 478.
+Package pdftex.def Info: photo/Exercice 14 - Solution.png  used on input line 436.
 (pdftex.def)             Requested size: 318.66948pt x 88.72157pt.
 ) (./tp2.tex [20 <./photo/Exercice 14 - Code.png> <./photo/Exercice 14 - Solution.png>]
 Chapitre 3.
 <photo/Exercice 15 - Code.png, id=154, 888.82062pt x 479.29062pt>
 File: photo/Exercice 15 - Code.png Graphic file (type png)
 <use photo/Exercice 15 - Code.png>
-Package pdftex.def Info: photo/Exercice 15 - Code.png  used on input line 25.
+Package pdftex.def Info: photo/Exercice 15 - Code.png  used on input line 22.
 (pdftex.def)             Requested size: 318.66948pt x 171.83508pt.
 <photo/Exercice 15 - Solution.png, id=155, 414.04688pt x 125.46875pt>
 File: photo/Exercice 15 - Solution.png Graphic file (type png)
 <use photo/Exercice 15 - Solution.png>
-Package pdftex.def Info: photo/Exercice 15 - Solution.png  used on input line 34.
+Package pdftex.def Info: photo/Exercice 15 - Solution.png  used on input line 31.
 (pdftex.def)             Requested size: 318.66948pt x 96.5691pt.
 [21
 
@@ -471,131 +471,131 @@ Package pdftex.def Info: photo/Exercice 15 - Solution.png  used on input line 34
 <photo/Exercice 16 - Code.png, id=160, 361.85187pt x 119.44624pt>
 File: photo/Exercice 16 - Code.png Graphic file (type png)
 <use photo/Exercice 16 - Code.png>
-Package pdftex.def Info: photo/Exercice 16 - Code.png  used on input line 54.
+Package pdftex.def Info: photo/Exercice 16 - Code.png  used on input line 48.
 (pdftex.def)             Requested size: 318.66948pt x 105.19319pt.
 <photo/Exercice 16 - Solution.png, id=161, 415.5525pt x 88.83188pt>
 File: photo/Exercice 16 - Solution.png Graphic file (type png)
 <use photo/Exercice 16 - Solution.png>
-Package pdftex.def Info: photo/Exercice 16 - Solution.png  used on input line 63.
+Package pdftex.def Info: photo/Exercice 16 - Solution.png  used on input line 57.
 (pdftex.def)             Requested size: 318.66948pt x 68.12422pt.
 <photo/Exercice 17 - Code.png, id=162, 289.58188pt x 97.86563pt>
 File: photo/Exercice 17 - Code.png Graphic file (type png)
 <use photo/Exercice 17 - Code.png>
-Package pdftex.def Info: photo/Exercice 17 - Code.png  used on input line 83.
+Package pdftex.def Info: photo/Exercice 17 - Code.png  used on input line 74.
 (pdftex.def)             Requested size: 318.66948pt x 107.70178pt.
  [22 <./photo/Exercice 15 - Solution.png> <./photo/Exercice 16 - Code.png> <./photo/Exercice 16 - Solution.png>]
 <photo/Exercice 17 - Solution.png, id=170, 495.35063pt x 93.34875pt>
 File: photo/Exercice 17 - Solution.png Graphic file (type png)
 <use photo/Exercice 17 - Solution.png>
-Package pdftex.def Info: photo/Exercice 17 - Solution.png  used on input line 92.
+Package pdftex.def Info: photo/Exercice 17 - Solution.png  used on input line 83.
 (pdftex.def)             Requested size: 318.66948pt x 60.0535pt.
 <photo/Exercice 18 - Code.png, id=171, 298.11375pt x 110.4125pt>
 File: photo/Exercice 18 - Code.png Graphic file (type png)
 <use photo/Exercice 18 - Code.png>
-Package pdftex.def Info: photo/Exercice 18 - Code.png  used on input line 112.
+Package pdftex.def Info: photo/Exercice 18 - Code.png  used on input line 100.
 (pdftex.def)             Requested size: 318.66948pt x 118.03236pt.
 <photo/Exercice 18 - Solution.png, id=172, 450.18187pt x 76.78688pt>
 File: photo/Exercice 18 - Solution.png Graphic file (type png)
 <use photo/Exercice 18 - Solution.png>
-Package pdftex.def Info: photo/Exercice 18 - Solution.png  used on input line 121.
+Package pdftex.def Info: photo/Exercice 18 - Solution.png  used on input line 109.
 (pdftex.def)             Requested size: 318.66948pt x 54.35736pt.
  [23 <./photo/Exercice 17 - Code.png> <./photo/Exercice 17 - Solution.png> <./photo/Exercice 18 - Code.png> <./photo/Exercice 18 - Solution.png>]
 <photo/Exercice 19 - Code.png, id=180, 297.11pt x 92.345pt>
 File: photo/Exercice 19 - Code.png Graphic file (type png)
 <use photo/Exercice 19 - Code.png>
-Package pdftex.def Info: photo/Exercice 19 - Code.png  used on input line 142.
+Package pdftex.def Info: photo/Exercice 19 - Code.png  used on input line 127.
 (pdftex.def)             Requested size: 318.66948pt x 99.0505pt.
 <photo/Exercice 19 - Solution.png, id=181, 513.41812pt x 93.34875pt>
 File: photo/Exercice 19 - Solution.png Graphic file (type png)
 <use photo/Exercice 19 - Solution.png>
-Package pdftex.def Info: photo/Exercice 19 - Solution.png  used on input line 151.
+Package pdftex.def Info: photo/Exercice 19 - Solution.png  used on input line 136.
 (pdftex.def)             Requested size: 318.66948pt x 57.93971pt.
 <photo/Exercice 20 - Code.png, id=182, 584.68437pt x 126.97438pt>
 File: photo/Exercice 20 - Code.png Graphic file (type png)
 <use photo/Exercice 20 - Code.png>
-Package pdftex.def Info: photo/Exercice 20 - Code.png  used on input line 171.
+Package pdftex.def Info: photo/Exercice 20 - Code.png  used on input line 153.
 (pdftex.def)             Requested size: 318.66948pt x 69.20644pt.
 <photo/Exercice 20 - Solution.png, id=183, 456.20438pt x 90.3375pt>
 File: photo/Exercice 20 - Solution.png Graphic file (type png)
 <use photo/Exercice 20 - Solution.png>
-Package pdftex.def Info: photo/Exercice 20 - Solution.png  used on input line 180.
+Package pdftex.def Info: photo/Exercice 20 - Solution.png  used on input line 162.
 (pdftex.def)             Requested size: 318.66948pt x 63.10484pt.
  [24 <./photo/Exercice 19 - Code.png> <./photo/Exercice 19 - Solution.png> <./photo/Exercice 20 - Code.png>]
 <photo/Exercice 21 - Code.png, id=192, 515.42563pt x 148.05313pt>
 File: photo/Exercice 21 - Code.png Graphic file (type png)
 <use photo/Exercice 21 - Code.png>
-Package pdftex.def Info: photo/Exercice 21 - Code.png  used on input line 200.
+Package pdftex.def Info: photo/Exercice 21 - Code.png  used on input line 179.
 (pdftex.def)             Requested size: 318.66948pt x 91.53896pt.
 <photo/Exercice 21 - Solution.png, id=193, 552.56438pt x 99.87312pt>
 File: photo/Exercice 21 - Solution.png Graphic file (type png)
 <use photo/Exercice 21 - Solution.png>
-Package pdftex.def Info: photo/Exercice 21 - Solution.png  used on input line 209.
+Package pdftex.def Info: photo/Exercice 21 - Solution.png  used on input line 188.
 (pdftex.def)             Requested size: 318.66948pt x 57.59727pt.
 <photo/Exercice 22 - Code.png, id=194, 471.26062pt x 338.76563pt>
 File: photo/Exercice 22 - Code.png Graphic file (type png)
 <use photo/Exercice 22 - Code.png>
-Package pdftex.def Info: photo/Exercice 22 - Code.png  used on input line 231.
+Package pdftex.def Info: photo/Exercice 22 - Code.png  used on input line 207.
 (pdftex.def)             Requested size: 318.66948pt x 229.07562pt.
  [25 <./photo/Exercice 20 - Solution.png> <./photo/Exercice 21 - Code.png> <./photo/Exercice 21 - Solution.png>]
 <photo/Exercice 22 - Solution.png, id=201, 494.34688pt x 147.55125pt>
 File: photo/Exercice 22 - Solution.png Graphic file (type png)
 <use photo/Exercice 22 - Solution.png>
-Package pdftex.def Info: photo/Exercice 22 - Solution.png  used on input line 240.
+Package pdftex.def Info: photo/Exercice 22 - Solution.png  used on input line 216.
 (pdftex.def)             Requested size: 318.66948pt x 95.11465pt.
 <photo/Exercice 23 - Code.png, id=202, 402.50375pt x 185.69376pt>
 File: photo/Exercice 23 - Code.png Graphic file (type png)
 <use photo/Exercice 23 - Code.png>
-Package pdftex.def Info: photo/Exercice 23 - Code.png  used on input line 262.
+Package pdftex.def Info: photo/Exercice 23 - Code.png  used on input line 235.
 (pdftex.def)             Requested size: 318.66948pt x 147.01663pt.
  [26 <./photo/Exercice 22 - Code.png> <./photo/Exercice 22 - Solution.png>]
 <photo/Exercice 23 - Solution.png, id=208, 461.22313pt x 143.03438pt>
 File: photo/Exercice 23 - Solution.png Graphic file (type png)
 <use photo/Exercice 23 - Solution.png>
-Package pdftex.def Info: photo/Exercice 23 - Solution.png  used on input line 271.
+Package pdftex.def Info: photo/Exercice 23 - Solution.png  used on input line 244.
 (pdftex.def)             Requested size: 318.66948pt x 98.82477pt.
 <photo/Exercice 24 - Code.png, id=209, 337.76187pt x 161.10187pt>
 File: photo/Exercice 24 - Code.png Graphic file (type png)
 <use photo/Exercice 24 - Code.png>
-Package pdftex.def Info: photo/Exercice 24 - Code.png  used on input line 292.
+Package pdftex.def Info: photo/Exercice 24 - Code.png  used on input line 262.
 (pdftex.def)             Requested size: 318.66948pt x 151.9987pt.
 <photo/Exercice 24 - Solution.png, id=210, 454.69875pt x 87.32625pt>
 File: photo/Exercice 24 - Solution.png Graphic file (type png)
 <use photo/Exercice 24 - Solution.png>
-Package pdftex.def Info: photo/Exercice 24 - Solution.png  used on input line 301.
+Package pdftex.def Info: photo/Exercice 24 - Solution.png  used on input line 271.
 (pdftex.def)             Requested size: 318.66948pt x 61.20258pt.
  [27 <./photo/Exercice 23 - Code.png> <./photo/Exercice 23 - Solution.png> <./photo/Exercice 24 - Code.png>]
 <photo/Exercice 25 - Code.png, id=217, 768.37062pt x 136.00812pt>
 File: photo/Exercice 25 - Code.png Graphic file (type png)
 <use photo/Exercice 25 - Code.png>
-Package pdftex.def Info: photo/Exercice 25 - Code.png  used on input line 322.
+Package pdftex.def Info: photo/Exercice 25 - Code.png  used on input line 289.
 (pdftex.def)             Requested size: 318.66948pt x 56.40703pt.
 <photo/Exercice 25 - Solution.png, id=218, 564.60938pt x 75.28125pt>
 File: photo/Exercice 25 - Solution.png Graphic file (type png)
 <use photo/Exercice 25 - Solution.png>
-Package pdftex.def Info: photo/Exercice 25 - Solution.png  used on input line 331.
+Package pdftex.def Info: photo/Exercice 25 - Solution.png  used on input line 298.
 (pdftex.def)             Requested size: 318.66948pt x 42.49033pt.
 <photo/Exercice 26 - Code.png, id=219, 397.98688pt x 289.58188pt>
 File: photo/Exercice 26 - Code.png Graphic file (type png)
 <use photo/Exercice 26 - Code.png>
-Package pdftex.def Info: photo/Exercice 26 - Code.png  used on input line 352.
+Package pdftex.def Info: photo/Exercice 26 - Code.png  used on input line 316.
 (pdftex.def)             Requested size: 318.66948pt x 231.8779pt.
  [28 <./photo/Exercice 24 - Solution.png> <./photo/Exercice 25 - Code.png> <./photo/Exercice 25 - Solution.png>]
 <photo/Exercice 26 - Solution.png, id=228, 582.67688pt x 93.85063pt>
 File: photo/Exercice 26 - Solution.png Graphic file (type png)
 <use photo/Exercice 26 - Solution.png>
-Package pdftex.def Info: photo/Exercice 26 - Solution.png  used on input line 361.
+Package pdftex.def Info: photo/Exercice 26 - Solution.png  used on input line 325.
 (pdftex.def)             Requested size: 318.66948pt x 51.32872pt.
 ) (./tp3.tex [29 <./photo/Exercice 26 - Code.png> <./photo/Exercice 26 - Solution.png>]
 Chapitre 4.
 <photo/Exercice 27 - Code.png, id=234, 337.26pt x 112.92188pt>
 File: photo/Exercice 27 - Code.png Graphic file (type png)
 <use photo/Exercice 27 - Code.png>
-Package pdftex.def Info: photo/Exercice 27 - Code.png  used on input line 36.
+Package pdftex.def Info: photo/Exercice 27 - Code.png  used on input line 33.
 (pdftex.def)             Requested size: 318.66948pt x 106.69966pt.
 <photo/Exercice 27 - Solution.png, id=235, 260.975pt x 85.82062pt>
 File: photo/Exercice 27 - Solution.png Graphic file (type png)
 <use photo/Exercice 27 - Solution.png>
-Package pdftex.def Info: photo/Exercice 27 - Solution.png  used on input line 45.
+Package pdftex.def Info: photo/Exercice 27 - Solution.png  used on input line 42.
 (pdftex.def)             Requested size: 318.66948pt x 104.79526pt.
 [30
 
@@ -603,148 +603,148 @@ Package pdftex.def Info: photo/Exercice 27 - Solution.png  used on input line 45
 <photo/Exercice 28 - Code.png, id=242, 260.975pt x 104.39pt>
 File: photo/Exercice 28 - Code.png Graphic file (type png)
 <use photo/Exercice 28 - Code.png>
-Package pdftex.def Info: photo/Exercice 28 - Code.png  used on input line 66.
+Package pdftex.def Info: photo/Exercice 28 - Code.png  used on input line 60.
 (pdftex.def)             Requested size: 318.66948pt x 127.47028pt.
 <photo/Exercice 28 - Solution.png, id=243, 292.09125pt x 107.40125pt>
 File: photo/Exercice 28 - Solution.png Graphic file (type png)
 <use photo/Exercice 28 - Solution.png>
-Package pdftex.def Info: photo/Exercice 28 - Solution.png  used on input line 75.
+Package pdftex.def Info: photo/Exercice 28 - Solution.png  used on input line 69.
 (pdftex.def)             Requested size: 318.66948pt x 117.18465pt.
  [31 <./photo/Exercice 27 - Solution.png> <./photo/Exercice 28 - Code.png> <./photo/Exercice 28 - Solution.png>]
 <photo/Exercice 29 - Code.png, id=250, 336.25626pt x 163.10938pt>
 File: photo/Exercice 29 - Code.png Graphic file (type png)
 <use photo/Exercice 29 - Code.png>
-Package pdftex.def Info: photo/Exercice 29 - Code.png  used on input line 95.
+Package pdftex.def Info: photo/Exercice 29 - Code.png  used on input line 86.
 (pdftex.def)             Requested size: 318.66948pt x 154.57968pt.
 <photo/Exercice 29 - Solution.png, id=251, 297.11pt x 111.41624pt>
 File: photo/Exercice 29 - Solution.png Graphic file (type png)
 <use photo/Exercice 29 - Solution.png>
-Package pdftex.def Info: photo/Exercice 29 - Solution.png  used on input line 104.
+Package pdftex.def Info: photo/Exercice 29 - Solution.png  used on input line 95.
 (pdftex.def)             Requested size: 318.66948pt x 119.5066pt.
 <photo/Exercice 30 - Code.png, id=252, 322.70563pt x 194.7275pt>
 File: photo/Exercice 30 - Code.png Graphic file (type png)
 <use photo/Exercice 30 - Code.png>
-Package pdftex.def Info: photo/Exercice 30 - Code.png  used on input line 126.
+Package pdftex.def Info: photo/Exercice 30 - Code.png  used on input line 114.
 (pdftex.def)             Requested size: 318.66948pt x 192.29945pt.
  [32 <./photo/Exercice 29 - Code.png> <./photo/Exercice 29 - Solution.png>]
 <photo/Exercice 30 - Solution.png, id=258, 339.2675pt x 110.4125pt>
 File: photo/Exercice 30 - Solution.png Graphic file (type png)
 <use photo/Exercice 30 - Solution.png>
-Package pdftex.def Info: photo/Exercice 30 - Solution.png  used on input line 135.
+Package pdftex.def Info: photo/Exercice 30 - Solution.png  used on input line 123.
 (pdftex.def)             Requested size: 318.66948pt x 103.71362pt.
 <photo/Exercice 31 - Code.png, id=259, 299.61937pt x 90.3375pt>
 File: photo/Exercice 31 - Code.png Graphic file (type png)
 <use photo/Exercice 31 - Code.png>
-Package pdftex.def Info: photo/Exercice 31 - Code.png  used on input line 155.
+Package pdftex.def Info: photo/Exercice 31 - Code.png  used on input line 140.
 (pdftex.def)             Requested size: 318.66948pt x 96.0881pt.
 <photo/Exercice 31 - Solution.png, id=260, 383.93437pt x 180.675pt>
 File: photo/Exercice 31 - Solution.png Graphic file (type png)
 <use photo/Exercice 31 - Solution.png>
-Package pdftex.def Info: photo/Exercice 31 - Solution.png  used on input line 164.
+Package pdftex.def Info: photo/Exercice 31 - Solution.png  used on input line 149.
 (pdftex.def)             Requested size: 318.66948pt x 149.97122pt.
  [33 <./photo/Exercice 30 - Code.png> <./photo/Exercice 30 - Solution.png> <./photo/Exercice 31 - Code.png>]
 <photo/Exercice 32 - Code.png, id=267, 373.89688pt x 111.41624pt>
 File: photo/Exercice 32 - Code.png Graphic file (type png)
 <use photo/Exercice 32 - Code.png>
-Package pdftex.def Info: photo/Exercice 32 - Code.png  used on input line 184.
+Package pdftex.def Info: photo/Exercice 32 - Code.png  used on input line 166.
 (pdftex.def)             Requested size: 318.66948pt x 94.96436pt.
 <photo/Exercice 32 - Solution.png, id=268, 365.86688pt x 79.79813pt>
 File: photo/Exercice 32 - Solution.png Graphic file (type png)
 <use photo/Exercice 32 - Solution.png>
-Package pdftex.def Info: photo/Exercice 32 - Solution.png  used on input line 193.
+Package pdftex.def Info: photo/Exercice 32 - Solution.png  used on input line 175.
 (pdftex.def)             Requested size: 318.66948pt x 69.5078pt.
 <photo/Exercice 33 - Code.png, id=269, 336.25626pt x 99.37125pt>
 File: photo/Exercice 33 - Code.png Graphic file (type png)
 <use photo/Exercice 33 - Code.png>
-Package pdftex.def Info: photo/Exercice 33 - Code.png  used on input line 214.
+Package pdftex.def Info: photo/Exercice 33 - Code.png  used on input line 193.
 (pdftex.def)             Requested size: 318.66948pt x 94.1747pt.
  [34 <./photo/Exercice 31 - Solution.png> <./photo/Exercice 32 - Code.png> <./photo/Exercice 32 - Solution.png>]
 <photo/Exercice 33 - Solution.png, id=276, 299.61937pt x 75.78313pt>
 File: photo/Exercice 33 - Solution.png Graphic file (type png)
 <use photo/Exercice 33 - Solution.png>
-Package pdftex.def Info: photo/Exercice 33 - Solution.png  used on input line 223.
+Package pdftex.def Info: photo/Exercice 33 - Solution.png  used on input line 202.
 (pdftex.def)             Requested size: 318.66948pt x 80.60724pt.
 <photo/Exercice 34 - Code.png, id=277, 319.69438pt x 123.96312pt>
 File: photo/Exercice 34 - Code.png Graphic file (type png)
 <use photo/Exercice 34 - Code.png>
-Package pdftex.def Info: photo/Exercice 34 - Code.png  used on input line 243.
+Package pdftex.def Info: photo/Exercice 34 - Code.png  used on input line 219.
 (pdftex.def)             Requested size: 318.66948pt x 123.56747pt.
 <photo/Exercice 34 - Solution.png, id=278, 325.71687pt x 108.90688pt>
 File: photo/Exercice 34 - Solution.png Graphic file (type png)
 <use photo/Exercice 34 - Solution.png>
-Package pdftex.def Info: photo/Exercice 34 - Solution.png  used on input line 252.
+Package pdftex.def Info: photo/Exercice 34 - Solution.png  used on input line 228.
 (pdftex.def)             Requested size: 318.66948pt x 106.55847pt.
  [35 <./photo/Exercice 33 - Code.png> <./photo/Exercice 33 - Solution.png> <./photo/Exercice 34 - Code.png>]
 <photo/Exercice 35 - Code.png, id=285, 479.29062pt x 164.11313pt>
 File: photo/Exercice 35 - Code.png Graphic file (type png)
 <use photo/Exercice 35 - Code.png>
-Package pdftex.def Info: photo/Exercice 35 - Code.png  used on input line 274.
+Package pdftex.def Info: photo/Exercice 35 - Code.png  used on input line 247.
 (pdftex.def)             Requested size: 318.66948pt x 109.11632pt.
 <photo/Exercice 35 - Solution.png, id=286, 385.94188pt x 99.37125pt>
 File: photo/Exercice 35 - Solution.png Graphic file (type png)
 <use photo/Exercice 35 - Solution.png>
-Package pdftex.def Info: photo/Exercice 35 - Solution.png  used on input line 283.
+Package pdftex.def Info: photo/Exercice 35 - Solution.png  used on input line 256.
 (pdftex.def)             Requested size: 318.66948pt x 82.05052pt.
 <photo/Exercice 36 - Code.png, id=287, 419.06563pt x 226.34563pt>
 File: photo/Exercice 36 - Code.png Graphic file (type png)
 <use photo/Exercice 36 - Code.png>
-Package pdftex.def Info: photo/Exercice 36 - Code.png  used on input line 305.
+Package pdftex.def Info: photo/Exercice 36 - Code.png  used on input line 275.
 (pdftex.def)             Requested size: 318.66948pt x 172.1177pt.
  [36 <./photo/Exercice 34 - Solution.png> <./photo/Exercice 35 - Code.png> <./photo/Exercice 35 - Solution.png>]
 <photo/Exercice 36 - Solution.png, id=295, 305.64188pt x 84.315pt>
 File: photo/Exercice 36 - Solution.png Graphic file (type png)
 <use photo/Exercice 36 - Solution.png>
-Package pdftex.def Info: photo/Exercice 36 - Solution.png  used on input line 314.
+Package pdftex.def Info: photo/Exercice 36 - Solution.png  used on input line 284.
 (pdftex.def)             Requested size: 318.66948pt x 87.91322pt.
 <photo/Exercice 37 - Code.png, id=296, 250.43562pt x 85.82062pt>
 File: photo/Exercice 37 - Code.png Graphic file (type png)
 <use photo/Exercice 37 - Code.png>
-Package pdftex.def Info: photo/Exercice 37 - Code.png  used on input line 342.
+Package pdftex.def Info: photo/Exercice 37 - Code.png  used on input line 309.
 (pdftex.def)             Requested size: 318.66948pt x 109.21487pt.
  [37 <./photo/Exercice 36 - Code.png> <./photo/Exercice 36 - Solution.png>]
 <photo/Exercice 37 - Solution.png, id=302, 382.42876pt x 120.95187pt>
 File: photo/Exercice 37 - Solution.png Graphic file (type png)
 <use photo/Exercice 37 - Solution.png>
-Package pdftex.def Info: photo/Exercice 37 - Solution.png  used on input line 351.
+Package pdftex.def Info: photo/Exercice 37 - Solution.png  used on input line 318.
 (pdftex.def)             Requested size: 318.66948pt x 100.79051pt.
 <photo/Exercice 38 - Code.png, id=303, 294.09875pt x 145.04187pt>
 File: photo/Exercice 38 - Code.png Graphic file (type png)
 <use photo/Exercice 38 - Code.png>
-Package pdftex.def Info: photo/Exercice 38 - Code.png  used on input line 370.
+Package pdftex.def Info: photo/Exercice 38 - Code.png  used on input line 334.
 (pdftex.def)             Requested size: 318.66948pt x 157.16075pt.
 <photo/Exercice 38 - Solution.png, id=304, 355.82938pt x 114.4275pt>
 File: photo/Exercice 38 - Solution.png Graphic file (type png)
 <use photo/Exercice 38 - Solution.png>
-Package pdftex.def Info: photo/Exercice 38 - Solution.png  used on input line 379.
+Package pdftex.def Info: photo/Exercice 38 - Solution.png  used on input line 343.
 (pdftex.def)             Requested size: 318.66948pt x 102.48093pt.
  [38 <./photo/Exercice 37 - Code.png> <./photo/Exercice 37 - Solution.png> <./photo/Exercice 38 - Code.png>]
 <photo/Exercice 39 - Code.png, id=312, 416.05438pt x 123.46124pt>
 File: photo/Exercice 39 - Code.png Graphic file (type png)
 <use photo/Exercice 39 - Code.png>
-Package pdftex.def Info: photo/Exercice 39 - Code.png  used on input line 399.
+Package pdftex.def Info: photo/Exercice 39 - Code.png  used on input line 360.
 (pdftex.def)             Requested size: 318.66948pt x 94.56621pt.
 <photo/Exercice 39 - Solution.png, id=313, 378.41376pt x 87.82813pt>
 File: photo/Exercice 39 - Solution.png Graphic file (type png)
 <use photo/Exercice 39 - Solution.png>
-Package pdftex.def Info: photo/Exercice 39 - Solution.png  used on input line 408.
+Package pdftex.def Info: photo/Exercice 39 - Solution.png  used on input line 369.
 (pdftex.def)             Requested size: 318.66948pt x 73.96272pt.
 <photo/Exercice 40 - Code.png, id=314, 377.91188pt x 204.765pt>
 File: photo/Exercice 40 - Code.png Graphic file (type png)
 <use photo/Exercice 40 - Code.png>
-Package pdftex.def Info: photo/Exercice 40 - Code.png  used on input line 429.
+Package pdftex.def Info: photo/Exercice 40 - Code.png  used on input line 387.
 (pdftex.def)             Requested size: 318.66948pt x 172.66692pt.
  [39 <./photo/Exercice 38 - Solution.png> <./photo/Exercice 39 - Code.png> <./photo/Exercice 39 - Solution.png>]
 <photo/Exercice 40 - Solution.png, id=321, 391.4625pt x 105.89563pt>
 File: photo/Exercice 40 - Solution.png Graphic file (type png)
 <use photo/Exercice 40 - Solution.png>
-Package pdftex.def Info: photo/Exercice 40 - Solution.png  used on input line 438.
+Package pdftex.def Info: photo/Exercice 40 - Solution.png  used on input line 396.
 (pdftex.def)             Requested size: 318.66948pt x 86.20801pt.
 ) (./tp4.tex [40 <./photo/Exercice 40 - Code.png> <./photo/Exercice 40 - Solution.png>]
 Chapitre 5.
 <photo/Exercice 41 - Code.png, id=327, 304.13625pt x 84.81688pt>
 File: photo/Exercice 41 - Code.png Graphic file (type png)
 <use photo/Exercice 41 - Code.png>
-Package pdftex.def Info: photo/Exercice 41 - Code.png  used on input line 43.
+Package pdftex.def Info: photo/Exercice 41 - Code.png  used on input line 37.
 (pdftex.def)             Requested size: 318.66948pt x 88.87267pt.
 [41
 
@@ -752,57 +752,57 @@ Package pdftex.def Info: photo/Exercice 41 - Code.png  used on input line 43.
 <photo/Exercice 41 - Solution.png, id=331, 303.1325pt x 152.06813pt>
 File: photo/Exercice 41 - Solution.png Graphic file (type png)
 <use photo/Exercice 41 - Solution.png>
-Package pdftex.def Info: photo/Exercice 41 - Solution.png  used on input line 52.
+Package pdftex.def Info: photo/Exercice 41 - Solution.png  used on input line 46.
 (pdftex.def)             Requested size: 318.66948pt x 159.86418pt.
 
-Overfull \hbox (4.55249pt too wide) in paragraph at lines 61--61
+Overfull \hbox (4.55249pt too wide) in paragraph at lines 52--52
 []\T1/cmr/bx/n/17.28 Exercice 3 : Com-pres-sion de ca-rac-tères (Run-Length
  []
 
 <photo/Exercice 43 - Code.png, id=332, 472.76625pt x 174.6525pt>
 File: photo/Exercice 43 - Code.png Graphic file (type png)
 <use photo/Exercice 43 - Code.png>
-Package pdftex.def Info: photo/Exercice 43 - Code.png  used on input line 84.
+Package pdftex.def Info: photo/Exercice 43 - Code.png  used on input line 75.
 (pdftex.def)             Requested size: 318.66948pt x 117.7281pt.
 [42 <./photo/Exercice 41 - Code.png> <./photo/Exercice 41 - Solution.png>]
 <photo/Exercice 43 - Solution.png, id=339, 261.97874pt x 77.28876pt>
 File: photo/Exercice 43 - Solution.png Graphic file (type png)
 <use photo/Exercice 43 - Solution.png>
-Package pdftex.def Info: photo/Exercice 43 - Solution.png  used on input line 93.
+Package pdftex.def Info: photo/Exercice 43 - Solution.png  used on input line 84.
 (pdftex.def)             Requested size: 318.66948pt x 94.01616pt.
 
-Overfull \hbox (2.84317pt too wide) in paragraph at lines 102--102
+Overfull \hbox (2.84317pt too wide) in paragraph at lines 90--90
 []\T1/cmr/bx/n/17.28 Exercice 4 : Re-cherche de sous-chaîne (Pat-tern Mat-
  []
 
 <photo/Exercice 44 - Code.png, id=340, 604.2575pt x 293.59688pt>
 File: photo/Exercice 44 - Code.png Graphic file (type png)
 <use photo/Exercice 44 - Code.png>
-Package pdftex.def Info: photo/Exercice 44 - Code.png  used on input line 117.
+Package pdftex.def Info: photo/Exercice 44 - Code.png  used on input line 105.
 (pdftex.def)             Requested size: 318.66948pt x 154.83504pt.
 [43 <./photo/Exercice 43 - Code.png> <./photo/Exercice 43 - Solution.png>]
 <photo/Exercice 44 - Solution.png, id=346, 309.155pt x 81.80562pt>
 File: photo/Exercice 44 - Solution.png Graphic file (type png)
 <use photo/Exercice 44 - Solution.png>
-Package pdftex.def Info: photo/Exercice 44 - Solution.png  used on input line 126.
+Package pdftex.def Info: photo/Exercice 44 - Solution.png  used on input line 114.
 (pdftex.def)             Requested size: 318.66948pt x 84.33061pt.
 <photo/Exercice 45 - Code.png, id=347, 450.68375pt x 209.78375pt>
 File: photo/Exercice 45 - Code.png Graphic file (type png)
 <use photo/Exercice 45 - Code.png>
-Package pdftex.def Info: photo/Exercice 45 - Code.png  used on input line 158.
+Package pdftex.def Info: photo/Exercice 45 - Code.png  used on input line 143.
 (pdftex.def)             Requested size: 318.66948pt x 148.34248pt.
  [44 <./photo/Exercice 44 - Code.png> <./photo/Exercice 44 - Solution.png>]
 <photo/Exercice 45 - Solution.png, id=353, 435.6275pt x 176.66pt>
 File: photo/Exercice 45 - Solution.png Graphic file (type png)
 <use photo/Exercice 45 - Solution.png>
-Package pdftex.def Info: photo/Exercice 45 - Solution.png  used on input line 167.
+Package pdftex.def Info: photo/Exercice 45 - Solution.png  used on input line 152.
 (pdftex.def)             Requested size: 318.66948pt x 129.23029pt.
 ) (./tp5.tex [45 <./photo/Exercice 45 - Code.png> <./photo/Exercice 45 - Solution.png>]
 Chapitre 6.
 <photo/Exercice 46 - Code.png, id=359, 632.3625pt x 221.32687pt>
 File: photo/Exercice 46 - Code.png Graphic file (type png)
 <use photo/Exercice 46 - Code.png>
-Package pdftex.def Info: photo/Exercice 46 - Code.png  used on input line 41.
+Package pdftex.def Info: photo/Exercice 46 - Code.png  used on input line 37.
 (pdftex.def)             Requested size: 318.66948pt x 111.53445pt.
 [46
 
@@ -810,151 +810,151 @@ Package pdftex.def Info: photo/Exercice 46 - Code.png  used on input line 41.
 <photo/Exercice 46 - Solution.png, id=364, 605.26125pt x 172.14313pt>
 File: photo/Exercice 46 - Solution.png Graphic file (type png)
 <use photo/Exercice 46 - Solution.png>
-Package pdftex.def Info: photo/Exercice 46 - Solution.png  used on input line 50.
+Package pdftex.def Info: photo/Exercice 46 - Solution.png  used on input line 46.
 (pdftex.def)             Requested size: 318.66948pt x 90.6339pt.
 <photo/Exercice 47 - Code.png, id=365, 633.86812pt x 441.14813pt>
 File: photo/Exercice 47 - Code.png Graphic file (type png)
 <use photo/Exercice 47 - Code.png>
-Package pdftex.def Info: photo/Exercice 47 - Code.png  used on input line 85.
+Package pdftex.def Info: photo/Exercice 47 - Code.png  used on input line 77.
 (pdftex.def)             Requested size: 318.66948pt x 221.78516pt.
  [47 <./photo/Exercice 46 - Code.png> <./photo/Exercice 46 - Solution.png>]
 <photo/Exercice 47 - Solution.png, id=371, 687.06688pt x 146.5475pt>
 File: photo/Exercice 47 - Solution.png Graphic file (type png)
 <use photo/Exercice 47 - Solution.png>
-Package pdftex.def Info: photo/Exercice 47 - Solution.png  used on input line 94.
+Package pdftex.def Info: photo/Exercice 47 - Solution.png  used on input line 86.
 (pdftex.def)             Requested size: 318.66948pt x 67.96945pt.
  [48 <./photo/Exercice 47 - Code.png> <./photo/Exercice 47 - Solution.png>]
 <photo/Exercice 48 - Code.png, id=378, 528.47438pt x 337.26pt>
 File: photo/Exercice 48 - Code.png Graphic file (type png)
 <use photo/Exercice 48 - Code.png>
-Package pdftex.def Info: photo/Exercice 48 - Code.png  used on input line 128.
+Package pdftex.def Info: photo/Exercice 48 - Code.png  used on input line 115.
 (pdftex.def)             Requested size: 318.66948pt x 203.3662pt.
 <photo/Exercice 48 - Solution.png, id=379, 676.02562pt x 165.61874pt>
 File: photo/Exercice 48 - Solution.png Graphic file (type png)
 <use photo/Exercice 48 - Solution.png>
-Package pdftex.def Info: photo/Exercice 48 - Solution.png  used on input line 137.
+Package pdftex.def Info: photo/Exercice 48 - Solution.png  used on input line 124.
 (pdftex.def)             Requested size: 318.66948pt x 78.07079pt.
  [49 <./photo/Exercice 48 - Code.png> <./photo/Exercice 48 - Solution.png>]
 <photo/Exercice 49 - Code.png, id=386, 528.47438pt x 410.03188pt>
 File: photo/Exercice 49 - Code.png Graphic file (type png)
 <use photo/Exercice 49 - Code.png>
-Package pdftex.def Info: photo/Exercice 49 - Code.png  used on input line 170.
+Package pdftex.def Info: photo/Exercice 49 - Code.png  used on input line 153.
 (pdftex.def)             Requested size: 318.66948pt x 247.2473pt.
 <photo/Exercice 49 - Solution.png, id=387, 597.73312pt x 173.14688pt>
 File: photo/Exercice 49 - Solution.png Graphic file (type png)
 <use photo/Exercice 49 - Solution.png>
-Package pdftex.def Info: photo/Exercice 49 - Solution.png  used on input line 179.
+Package pdftex.def Info: photo/Exercice 49 - Solution.png  used on input line 162.
 (pdftex.def)             Requested size: 318.66948pt x 92.31166pt.
  [50 <./photo/Exercice 49 - Code.png> <./photo/Exercice 49 - Solution.png>]
 <photo/Exercice 50 - Code.png, id=393, 488.32437pt x 275.52937pt>
 File: photo/Exercice 50 - Code.png Graphic file (type png)
 <use photo/Exercice 50 - Code.png>
-Package pdftex.def Info: photo/Exercice 50 - Code.png  used on input line 220.
+Package pdftex.def Info: photo/Exercice 50 - Code.png  used on input line 199.
 (pdftex.def)             Requested size: 318.66948pt x 179.80667pt.
 <photo/Exercice 50 - Solution.png, id=394, 345.29pt x 165.61874pt>
 File: photo/Exercice 50 - Solution.png Graphic file (type png)
 <use photo/Exercice 50 - Solution.png>
-Package pdftex.def Info: photo/Exercice 50 - Solution.png  used on input line 229.
+Package pdftex.def Info: photo/Exercice 50 - Solution.png  used on input line 208.
 (pdftex.def)             Requested size: 318.66948pt x 152.85124pt.
  [51 <./photo/Exercice 50 - Code.png> <./photo/Exercice 50 - Solution.png>]
 <photo/Exercice 51 - Code.png, id=400, 384.43625pt x 265.49188pt>
 File: photo/Exercice 51 - Code.png Graphic file (type png)
 <use photo/Exercice 51 - Code.png>
-Package pdftex.def Info: photo/Exercice 51 - Code.png  used on input line 262.
+Package pdftex.def Info: photo/Exercice 51 - Code.png  used on input line 237.
 (pdftex.def)             Requested size: 318.66948pt x 220.08678pt.
 <photo/Exercice 51 - Solution.png, id=401, 446.16687pt x 136.00812pt>
 File: photo/Exercice 51 - Solution.png Graphic file (type png)
 <use photo/Exercice 51 - Solution.png>
-Package pdftex.def Info: photo/Exercice 51 - Solution.png  used on input line 271.
+Package pdftex.def Info: photo/Exercice 51 - Solution.png  used on input line 246.
 (pdftex.def)             Requested size: 318.66948pt x 97.14337pt.
  [52 <./photo/Exercice 51 - Code.png> <./photo/Exercice 51 - Solution.png>]
 <photo/Exercice 52 - Code.png, id=407, 513.41812pt x 411.5375pt>
 File: photo/Exercice 52 - Code.png Graphic file (type png)
 <use photo/Exercice 52 - Code.png>
-Package pdftex.def Info: photo/Exercice 52 - Code.png  used on input line 302.
+Package pdftex.def Info: photo/Exercice 52 - Code.png  used on input line 272.
 (pdftex.def)             Requested size: 318.66948pt x 255.4332pt.
 <photo/Exercice 52 - Solution.png, id=408, 394.97563pt x 170.6375pt>
 File: photo/Exercice 52 - Solution.png Graphic file (type png)
 <use photo/Exercice 52 - Solution.png>
-Package pdftex.def Info: photo/Exercice 52 - Solution.png  used on input line 311.
+Package pdftex.def Info: photo/Exercice 52 - Solution.png  used on input line 281.
 (pdftex.def)             Requested size: 318.66948pt x 137.67143pt.
  [53 <./photo/Exercice 52 - Code.png>]
 <photo/Exercice 53 - Code.png, id=413, 632.86438pt x 173.14688pt>
 File: photo/Exercice 53 - Code.png Graphic file (type png)
 <use photo/Exercice 53 - Code.png>
-Package pdftex.def Info: photo/Exercice 53 - Code.png  used on input line 349.
+Package pdftex.def Info: photo/Exercice 53 - Code.png  used on input line 316.
 (pdftex.def)             Requested size: 318.66948pt x 87.18616pt.
 <photo/Exercice 53 - Solution.png, id=414, 581.67313pt x 152.06813pt>
 File: photo/Exercice 53 - Solution.png Graphic file (type png)
 <use photo/Exercice 53 - Solution.png>
-Package pdftex.def Info: photo/Exercice 53 - Solution.png  used on input line 358.
+Package pdftex.def Info: photo/Exercice 53 - Solution.png  used on input line 325.
 (pdftex.def)             Requested size: 318.66948pt x 83.31055pt.
  [54 <./photo/Exercice 52 - Solution.png> <./photo/Exercice 53 - Code.png>]
 <photo/Exercice 54 - Code.png, id=421, 515.42563pt x 137.51375pt>
 File: photo/Exercice 54 - Code.png Graphic file (type png)
 <use photo/Exercice 54 - Code.png>
-Package pdftex.def Info: photo/Exercice 54 - Code.png  used on input line 392.
+Package pdftex.def Info: photo/Exercice 54 - Code.png  used on input line 357.
 (pdftex.def)             Requested size: 318.66948pt x 85.02263pt.
 <photo/Exercice 54 - Solution.png, id=422, 379.4175pt x 160.09813pt>
 File: photo/Exercice 54 - Solution.png Graphic file (type png)
 <use photo/Exercice 54 - Solution.png>
-Package pdftex.def Info: photo/Exercice 54 - Solution.png  used on input line 401.
+Package pdftex.def Info: photo/Exercice 54 - Solution.png  used on input line 366.
 (pdftex.def)             Requested size: 318.66948pt x 134.46683pt.
  [55 <./photo/Exercice 53 - Solution.png> <./photo/Exercice 54 - Code.png>]
 <photo/Exercice 55 - Code.png, id=428, 336.25626pt x 141.52875pt>
 File: photo/Exercice 55 - Code.png Graphic file (type png)
 <use photo/Exercice 55 - Code.png>
-Package pdftex.def Info: photo/Exercice 55 - Code.png  used on input line 432.
+Package pdftex.def Info: photo/Exercice 55 - Code.png  used on input line 395.
 (pdftex.def)             Requested size: 318.66948pt x 134.12761pt.
 <photo/Exercice 55 - Solution.png, id=429, 363.3575pt x 145.04187pt>
 File: photo/Exercice 55 - Solution.png Graphic file (type png)
 <use photo/Exercice 55 - Solution.png>
-Package pdftex.def Info: photo/Exercice 55 - Solution.png  used on input line 441.
+Package pdftex.def Info: photo/Exercice 55 - Solution.png  used on input line 404.
 (pdftex.def)             Requested size: 318.66948pt x 127.20787pt.
  [56 <./photo/Exercice 54 - Solution.png> <./photo/Exercice 55 - Code.png>]
 <photo/Exercice 56 - Code.png, id=435, 539.51563pt x 204.765pt>
 File: photo/Exercice 56 - Code.png Graphic file (type png)
 <use photo/Exercice 56 - Code.png>
-Package pdftex.def Info: photo/Exercice 56 - Code.png  used on input line 489.
+Package pdftex.def Info: photo/Exercice 56 - Code.png  used on input line 448.
 (pdftex.def)             Requested size: 318.66948pt x 120.94777pt.
  [57 <./photo/Exercice 55 - Solution.png>]
 <photo/Exercice 56 - Solution.png, id=440, 391.4625pt x 168.63pt>
 File: photo/Exercice 56 - Solution.png Graphic file (type png)
 <use photo/Exercice 56 - Solution.png>
-Package pdftex.def Info: photo/Exercice 56 - Solution.png  used on input line 498.
+Package pdftex.def Info: photo/Exercice 56 - Solution.png  used on input line 457.
 (pdftex.def)             Requested size: 318.66948pt x 137.27913pt.
 <photo/Exercice 57 - Code.png, id=441, 637.38126pt x 256.45813pt>
 File: photo/Exercice 57 - Code.png Graphic file (type png)
 <use photo/Exercice 57 - Code.png>
-Package pdftex.def Info: photo/Exercice 57 - Code.png  used on input line 533.
+Package pdftex.def Info: photo/Exercice 57 - Code.png  used on input line 489.
 (pdftex.def)             Requested size: 318.66948pt x 128.22092pt.
  [58 <./photo/Exercice 56 - Code.png> <./photo/Exercice 56 - Solution.png>]
 <photo/Exercice 57 - Solution.png, id=447, 620.3175pt x 155.58125pt>
 File: photo/Exercice 57 - Solution.png Graphic file (type png)
 <use photo/Exercice 57 - Solution.png>
-Package pdftex.def Info: photo/Exercice 57 - Solution.png  used on input line 542.
+Package pdftex.def Info: photo/Exercice 57 - Solution.png  used on input line 498.
 (pdftex.def)             Requested size: 318.66948pt x 79.92462pt.
 <photo/Exercice 58 - Code.png, id=448, 367.87437pt x 225.84375pt>
 File: photo/Exercice 58 - Code.png Graphic file (type png)
 <use photo/Exercice 58 - Code.png>
-Package pdftex.def Info: photo/Exercice 58 - Code.png  used on input line 578.
+Package pdftex.def Info: photo/Exercice 58 - Code.png  used on input line 530.
 (pdftex.def)             Requested size: 318.66948pt x 195.64851pt.
  [59 <./photo/Exercice 57 - Code.png> <./photo/Exercice 57 - Solution.png>]
 <photo/Exercice 58 - Solution.png, id=454, 388.45125pt x 176.66pt>
 File: photo/Exercice 58 - Solution.png Graphic file (type png)
 <use photo/Exercice 58 - Solution.png>
-Package pdftex.def Info: photo/Exercice 58 - Solution.png  used on input line 587.
+Package pdftex.def Info: photo/Exercice 58 - Solution.png  used on input line 539.
 (pdftex.def)             Requested size: 318.66948pt x 144.92682pt.
  [60 <./photo/Exercice 58 - Code.png> <./photo/Exercice 58 - Solution.png>]
 <photo/Exercice 59 - Code.png, id=461, 403.5075pt x 304.63812pt>
 File: photo/Exercice 59 - Code.png Graphic file (type png)
 <use photo/Exercice 59 - Code.png>
-Package pdftex.def Info: photo/Exercice 59 - Code.png  used on input line 626.
+Package pdftex.def Info: photo/Exercice 59 - Code.png  used on input line 575.
 (pdftex.def)             Requested size: 318.66948pt x 240.58708pt.
 <photo/Exercice 59 - Solution.png, id=462, 700.11563pt x 190.21063pt>
 File: photo/Exercice 59 - Solution.png Graphic file (type png)
 <use photo/Exercice 59 - Solution.png>
-Package pdftex.def Info: photo/Exercice 59 - Solution.png  used on input line 635.
+Package pdftex.def Info: photo/Exercice 59 - Solution.png  used on input line 584.
 (pdftex.def)             Requested size: 318.66948pt x 86.5779pt.
 ) (./projet.tex [61 <./photo/Exercice 59 - Code.png> <./photo/Exercice 59 - Solution.png>] [62]
 Chapitre 7.
