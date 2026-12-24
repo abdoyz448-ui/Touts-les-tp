@@ -1,0 +1,122 @@
+\chapter{Projet : Gestion de location de véhicules}
+
+\section{Introduction}
+
+Ce projet, réalisé par le groupe 07, consiste à développer en Python une petite
+application pour une agence de location. Elle permet de gérer les véhicules, de
+suivre leur disponibilité et de consulter leurs tarifs. Le programme est divisé
+en quatre modules, ce qui le rend plus clair et plus facile à modifier.
+
+\section{Module 1 : Les données (data.py)}
+
+\textbf{Énoncé :}
+
+Créer une liste principale de véhicules, où chaque véhicule est un dictionnaire contenant :
+\begin{itemize}
+    \item l'immatriculation, la marque et le modèle ;
+    \item la catégorie et le tarif journalier ;
+    \item la disponibilité (oui ou non).
+\end{itemize}
+
+\textbf{Solution :}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/data.jpeg}}
+    \caption{Code source de data.py}
+    \label{fig:projet_data}
+\end{figure}
+
+\section{Module 2 : La gestion (management.py)}
+
+\textbf{Énoncé :}
+
+Écrire les fonctions qui permettent de :
+\begin{itemize}
+    \item ajouter un véhicule avec une immatriculation unique ;
+    \item supprimer un véhicule du parc ;
+    \item modifier la disponibilité d'un véhicule.
+\end{itemize}
+
+\textbf{Solution :}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/management.jpeg}}
+    \caption{Code source de management.py}
+    \label{fig:projet_management}
+\end{figure}
+
+\section{Module 3 : L'affichage et les statistiques (display.py)}
+
+\textbf{Énoncé :}
+
+Écrire les fonctions qui permettent de :
+\begin{itemize}
+    \item rechercher un véhicule par son immatriculation ;
+    \item afficher le véhicule au tarif journalier le plus élevé ;
+    \item afficher tous les véhicules ;
+    \item afficher la catégorie la plus représentée.
+\end{itemize}
+
+\textbf{Solution :}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/display.jpeg}}
+    \caption{Code source de \texttt{display.py}}
+    \label{fig:projet_display}
+\end{figure}
+
+\section{Module 4 : Le programme principal (main.py)}
+
+\textbf{Énoncé :}
+
+Créer un menu interactif avec une boucle while et match-casequi permet de :
+\begin{itemize}
+    \item afficher les choix disponibles ;
+    \item lire le choix de l'utilisateur et appeler la fonction correspondante ;
+    \item quitter le programme avec le choix 0.
+\end{itemize}
+
+\textbf{Solution :}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/main1.jpeg}}
+    \caption{Code source de \texttt{main.py} (partie 1)}
+    \label{fig:projet_main1}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/main2.jpeg}}
+    \caption{Code source de main.py (partie 2)}
+    \label{fig:projet_main2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/main3.jpeg}}
+    \caption{Code source de main.py (partie 3)}
+    \label{fig:projet_main3}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth,height=0.8\textheight,keepaspectratio]{\detokenize{photo/main4.jpeg}}
+    \caption{Code source de main.py (partie 4)}
+    \label{fig:projet_main4}
+\end{figure}
+
+\section{Conclusion}
+
+Grâce à ce projet, nous avons appris à organiser un programme en plusieurs
+modules et à manipuler une liste de dictionnaires à l'aide de fonctions, de
+boucles et de conditions. Cette application reste simple, mais elle peut être
+améliorée, par exemple en enregistrant les données dans un fichier.
+Et en ce projet est cree par :
+\begin{itemize}
+    \item \textbf{Abderrahmane Hmid} : \
+    \item \textbf{Abderrahmane Elyazidi} : \
+    \item \textbf{Saad braih} : \
